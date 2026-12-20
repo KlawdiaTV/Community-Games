@@ -1,1 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <title>Community Games | The Parlor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0c0c14;
+      --surface: #151625;
+      --purple: #a755f7;
+      --purple-light: #c48cff;
+      --text: #f8f4ef;
+      --muted: #b8b4c5;
+      --border: rgba(248,244,239,.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, .brand {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    .purple {
+      color: var(--purple-light);
+    }
+
+    /* NAVIGATION */
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: #10101b;
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--purple-light);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--purple-light);
+    }
+
+    /* HERO */
+
+    .hero {
+      text-align: center;
+      padding: 110px 0;
+      background: radial-gradient(
+        ellipse at 50% 20%,
+        rgba(167,85,247,.22),
+        transparent 65%
+      );
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      font-size: .78rem;
+      font-weight: 800;
+      color: var(--purple-light);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 6vw, 4.8rem);
+      line-height: 1.2;
+      margin: 22px 0;
+    }
+
+    .subtitle {
+      max-width: 700px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+      font-style: italic;
+    }
+
+    /* BUTTONS */
+
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 25px;
+      background: var(--purple);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: .9rem;
+      border-radius: 999px;
+    }
+
+    .button:hover {
+      background: var(--purple-light);
+      color: var(--bg);
+    }
+
+    /* SECTIONS */
+
+    section.content {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      margin: 12px 0;
+    }
+
+    .section-heading p {
+      max-width: 650px;
+      margin: auto;
+      color: var(--muted);
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 34px;
+      text-align: center;
+    }
+
+    .panel h3 {
+      color: var(--purple-light);
+      margin-top: 0;
+    }
+
+    .panel p {
+      color: var(--muted);
+    }
+
+    /* FOOTER */
+
+    footer {
+      text-align: center;
+      border-top: 1px solid var(--border);
+      padding: 35px 20px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    footer a {
+      color: var(--purple-light);
+      text-decoration: none;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 700px) {
+      .nav {
+        flex-direction: column;
+        padding: 18px 0;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section.content {
+        padding: 60px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+    <nav class="container nav">
+
+      <a class="brand"
+         href="https://klawdiatv.github.io/The-Parlor/">
+        THE <span>PARLOR</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#upcoming">Upcoming Events</a>
+        <a href="#games">Game Library</a>
+        <a href="#previous">Past Events</a>
+        <a href="https://klawdiatv.github.io/The-Parlor/">
+          Main Website
+        </a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="hero">
+      <div class="container">
+
+        <div class="eyebrow">
+          THE PARLOR · COMMUNITY EVENTS
+        </div>
+
+        <h1>
+          COMMUNITY <span class="purple">GAMES</span>
+        </h1>
+
+        <p class="subtitle">
+          Good games. Questionable teamwork.
+          Excellent company.
+        </p>
+
+        <a class="button" href="#games">
+          Explore Our Games
+        </a>
+
+      </div>
+    </section>
+
+    <!-- UPCOMING EVENTS -->
+
+    <section class="content" id="upcoming">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">
+            01 / WHAT'S NEXT
+          </div>
+
+          <h2>
+            Upcoming <span class="purple">Sessions</span>
+          </h2>
+
+          <p>
+            Find out what we're playing next and
+            when the community is getting together.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Nothing Scheduled Yet</h3>
+
+          <p>
+            Our next community gaming session
+            will be announced here.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MULTIPLAYER LIBRARY -->
+
+    <section class="content" id="games">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">
+            02 / WHAT WE PLAY
+          </div>
+
+          <h2>
+            Multiplayer <span class="purple">Game Library</span>
+          </h2>
+
+          <p>
+            From cooperative adventures to
+            absolute multiplayer chaos.
+            These are the games we can explore together.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Game Library Coming Soon</h3>
+
+          <p>
+            We're putting together our collection
+            of multiplayer games.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PREVIOUS EVENTS -->
+
+    <section class="content" id="previous">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">
+            03 / THE MEMORIES
+          </div>
+
+          <h2>
+            Previous <span class="purple">Adventures</span>
+          </h2>
+
+          <p>
+            A collection of community gaming sessions,
+            memorable moments, and questionable decisions.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Our Story Starts Here</h3>
+
+          <p>
+            Completed gaming events and highlights
+            will appear here.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <p>
+      &copy; <span id="year"></span>
+      The Parlor · KlawdiaTV
+    </p>
+
+    <p>
+      <a href="https://klawdiatv.github.io/The-Parlor/">
+        Main Website
+      </a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
