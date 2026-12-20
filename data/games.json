@@ -8,7 +8,7 @@
       "description": "Team-based tactical shooting, questionable aim, and competitive chaos.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": ""
+      "steamUrl": "https://store.steampowered.com/app/730/CounterStrike_2/"
     },
     {
       "id": "among-us",
@@ -17,7 +17,7 @@
       "description": "Find the impostors, complete tasks, and trust absolutely nobody.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": ""
+      "steamUrl": "https://store.steampowered.com/app/945360/Among_Us/"
     },
     {
       "id": "euro-truck-simulator-2",
@@ -26,7 +26,7 @@
       "description": "Relaxing convoy drives and conversations that inevitably get weird.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": "https://store.steampowered.com/app/227300/"
+      "steamUrl": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/"
     },
     {
       "id": "last-pirates-die-together",
@@ -35,7 +35,7 @@
       "description": "Pirate-themed cooperative horror full of monsters, treasure, and chaos.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": "https://store.steampowered.com/app/4317790/"
+      "steamUrl": "https://store.steampowered.com/app/4317790/Last_Pirates_Die_Together/"
     },
     {
       "id": "liars-bar",
@@ -44,7 +44,7 @@
       "description": "Bluff, deceive your friends, and find out who can keep a straight face.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": ""
+      "steamUrl": "https://store.steampowered.com/app/3097560/Liars_Bar/"
     },
     {
       "id": "meccha-chameleon",
@@ -53,7 +53,7 @@
       "description": "A colorful hide-and-seek game where blending into the environment is everything.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": "https://store.steampowered.com/app/4704690/"
+      "steamUrl": "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
     },
     {
       "id": "mimesis",
@@ -62,7 +62,7 @@
       "description": "Cooperative horror where monsters can imitate your teammates.",
       "platform": "Steam",
       "players": 4,
-      "steamUrl": "https://store.steampowered.com/app/2827200/"
+      "steamUrl": "https://store.steampowered.com/app/2827200/MIMESIS/"
     },
     {
       "id": "payday-2",
@@ -71,7 +71,7 @@
       "description": "Plan a heist, grab the loot, and pretend everything is going according to plan.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": ""
+      "steamUrl": "https://store.steampowered.com/app/218620/PAYDAY_2/"
     },
     {
       "id": "red-dead-redemption-2",
@@ -80,7 +80,7 @@
       "description": "Explore the Wild West together in Red Dead Online.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": ""
+      "steamUrl": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/"
     },
     {
       "id": "rob-run",
@@ -89,7 +89,7 @@
       "description": "Multiplayer robberies, looting, survival, and daring escapes.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": "https://store.steampowered.com/app/4262460/"
+      "steamUrl": "https://store.steampowered.com/app/4262460/ROB_RUN/"
     },
     {
       "id": "rubber-bandits",
@@ -98,7 +98,7 @@
       "description": "Ridiculous physics-based fights, robberies, and multiplayer mayhem.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": "https://store.steampowered.com/app/1206610/"
+      "steamUrl": "https://store.steampowered.com/app/1206610/Rubber_Bandits/"
     },
     {
       "id": "supermarket-together",
@@ -107,7 +107,7 @@
       "description": "Run a supermarket with friends. What could possibly go wrong?",
       "platform": "Steam",
       "players": null,
-      "steamUrl": "https://store.steampowered.com/app/2709570/"
+      "steamUrl": "https://store.steampowered.com/app/2709570/Supermarket_Together/"
     },
     {
       "id": "valheim",
@@ -116,7 +116,7 @@
       "description": "Build, explore, fight monsters, and survive together in a Viking world.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": ""
+      "steamUrl": "https://store.steampowered.com/app/892970/Valheim/"
     },
     {
       "id": "witch-it",
@@ -125,7 +125,7 @@
       "description": "A magical hide-and-seek adventure with witches and hunters.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": ""
+      "steamUrl": "https://store.steampowered.com/app/559650/Witch_It/"
     },
     {
       "id": "demonologist",
@@ -134,7 +134,7 @@
       "description": "Investigate paranormal activity together and try not to panic.",
       "platform": "Steam",
       "players": 4,
-      "steamUrl": "https://store.steampowered.com/app/1929610/"
+      "steamUrl": "https://store.steampowered.com/app/1929610/Demonologist/"
     },
     {
       "id": "hands-over",
@@ -143,7 +143,7 @@
       "description": "Sinister multiplayer mini-games involving bluffing, sabotage, and risky decisions.",
       "platform": "Steam",
       "players": 5,
-      "steamUrl": "https://store.steampowered.com/app/4661070/"
+      "steamUrl": "https://store.steampowered.com/app/4661070/HANDS_OVER/"
     },
     {
       "id": "repo",
@@ -152,7 +152,7 @@
       "description": "Recover valuables with your team while trying to survive the monsters.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": ""
+      "steamUrl": "https://store.steampowered.com/app/3241660/REPO/"
     }
   ]
 }
