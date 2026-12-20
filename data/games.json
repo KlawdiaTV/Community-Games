@@ -1,3 +1,158 @@
+
 {
-  "games": []
+  "games": [
+    {
+      "id": "counter-strike-2",
+      "title": "Counter-Strike 2",
+      "category": "Action & Competitive",
+      "description": "Team-based tactical shooting, questionable aim, and competitive chaos.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": ""
+    },
+    {
+      "id": "among-us",
+      "title": "Among Us",
+      "category": "Party & Chaos",
+      "description": "Find the impostors, complete tasks, and trust absolutely nobody.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": ""
+    },
+    {
+      "id": "euro-truck-simulator-2",
+      "title": "Euro Truck Simulator 2",
+      "category": "Survival & Co-op",
+      "description": "Relaxing convoy drives and conversations that inevitably get weird.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": "https://store.steampowered.com/app/227300/"
+    },
+    {
+      "id": "last-pirates-die-together",
+      "title": "Last Pirates: Die Together",
+      "category": "Co-op Horror",
+      "description": "Pirate-themed cooperative horror full of monsters, treasure, and chaos.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": "https://store.steampowered.com/app/4317790/"
+    },
+    {
+      "id": "liars-bar",
+      "title": "Liar's Bar",
+      "category": "Party & Chaos",
+      "description": "Bluff, deceive your friends, and find out who can keep a straight face.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": ""
+    },
+    {
+      "id": "meccha-chameleon",
+      "title": "MECCHA CHAMELEON",
+      "category": "Party & Chaos",
+      "description": "A colorful hide-and-seek game where blending into the environment is everything.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": "https://store.steampowered.com/app/4704690/"
+    },
+    {
+      "id": "mimesis",
+      "title": "MIMESIS",
+      "category": "Co-op Horror",
+      "description": "Cooperative horror where monsters can imitate your teammates.",
+      "platform": "Steam",
+      "players": 4,
+      "steamUrl": "https://store.steampowered.com/app/2827200/"
+    },
+    {
+      "id": "payday-2",
+      "title": "PAYDAY 2",
+      "category": "Action & Competitive",
+      "description": "Plan a heist, grab the loot, and pretend everything is going according to plan.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": ""
+    },
+    {
+      "id": "red-dead-redemption-2",
+      "title": "Red Dead Redemption 2",
+      "category": "Survival & Co-op",
+      "description": "Explore the Wild West together in Red Dead Online.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": ""
+    },
+    {
+      "id": "rob-run",
+      "title": "ROB RUN",
+      "category": "Action & Competitive",
+      "description": "Multiplayer robberies, looting, survival, and daring escapes.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": "https://store.steampowered.com/app/4262460/"
+    },
+    {
+      "id": "rubber-bandits",
+      "title": "Rubber Bandits",
+      "category": "Party & Chaos",
+      "description": "Ridiculous physics-based fights, robberies, and multiplayer mayhem.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": "https://store.steampowered.com/app/1206610/"
+    },
+    {
+      "id": "supermarket-together",
+      "title": "Supermarket Together",
+      "category": "Survival & Co-op",
+      "description": "Run a supermarket with friends. What could possibly go wrong?",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": "https://store.steampowered.com/app/2709570/"
+    },
+    {
+      "id": "valheim",
+      "title": "Valheim",
+      "category": "Survival & Co-op",
+      "description": "Build, explore, fight monsters, and survive together in a Viking world.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": ""
+    },
+    {
+      "id": "witch-it",
+      "title": "Witch It",
+      "category": "Party & Chaos",
+      "description": "A magical hide-and-seek adventure with witches and hunters.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": ""
+    },
+    {
+      "id": "demonologist",
+      "title": "Demonologist",
+      "category": "Co-op Horror",
+      "description": "Investigate paranormal activity together and try not to panic.",
+      "platform": "Steam",
+      "players": 4,
+      "steamUrl": "https://store.steampowered.com/app/1929610/"
+    },
+    {
+      "id": "hands-over",
+      "title": "HANDS OVER",
+      "category": "Party & Chaos",
+      "description": "Sinister multiplayer mini-games involving bluffing, sabotage, and risky decisions.",
+      "platform": "Steam",
+      "players": 5,
+      "steamUrl": "https://store.steampowered.com/app/4661070/"
+    },
+    {
+      "id": "repo",
+      "title": "R.E.P.O.",
+      "category": "Co-op Horror",
+      "description": "Recover valuables with your team while trying to survive the monsters.",
+      "platform": "Steam",
+      "players": null,
+      "steamUrl": ""
+    }
+  ]
 }
