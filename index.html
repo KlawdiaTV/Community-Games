@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0c0c14">
-  <meta name="description" content="The Parlor Community Games: multiplayer library, upcoming sessions and past adventures.">
+  <meta name="description" content="Community Gaming: multiplayer games, upcoming sessions and previous adventures.">
 
-  <title>Community Games | The Parlor</title>
+  <title>Community Gaming | The Parlor</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,11 +25,13 @@
       --border: rgba(248,244,239,.14);
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 105px;
+      scroll-padding-top: 110px;
     }
 
     body {
@@ -44,10 +46,21 @@
       font-family: "Cinzel", Georgia, serif;
     }
 
-    a { color: inherit; }
-    button, input { font: inherit; }
-    button { cursor: pointer; }
-    [hidden] { display: none !important; }
+    a {
+      color: inherit;
+    }
+
+    button, input {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
 
     a:focus-visible,
     button:focus-visible,
@@ -61,15 +74,19 @@
       margin: auto;
     }
 
-    .purple { color: var(--purple-light); }
+    .purple {
+      color: var(--purple-light);
+    }
 
-    /* NAVIGATION */
+    /* =========================
+       NAVIGATION
+    ========================= */
 
     header {
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(12,12,20,.95);
+      background: rgba(12,12,20,.96);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
@@ -83,36 +100,54 @@
     }
 
     .brand {
+      flex-shrink: 0;
+      font-size: 1.05rem;
       font-weight: 800;
       text-decoration: none;
     }
 
-    .brand span { color: var(--purple-light); }
+    .brand span {
+      color: var(--purple-light);
+    }
 
     .nav-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px 22px;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px 19px;
     }
 
     .nav-links a {
       color: var(--muted);
-      font-size: .9rem;
+      font-size: .79rem;
+      font-weight: 500;
       text-decoration: none;
+      transition: color .2s;
     }
 
-    .nav-links a:hover { color: var(--purple-light); }
+    .nav-links a:hover {
+      color: var(--purple-light);
+    }
 
-    /* HERO */
+    .nav-links a.active {
+      color: var(--purple-light);
+      font-weight: 700;
+    }
+
+    /* =========================
+       HERO
+    ========================= */
 
     .hero {
       text-align: center;
-      padding: 110px 0 100px;
-      background: radial-gradient(
-        ellipse at 50% 20%,
-        rgba(167,85,247,.25),
-        transparent 65%
-      );
+      padding: 105px 0 95px;
+      background:
+        radial-gradient(
+          ellipse at 50% 15%,
+          rgba(167,85,247,.25),
+          transparent 65%
+        );
     }
 
     .eyebrow {
@@ -159,11 +194,17 @@
       transform: translateY(-2px);
     }
 
-    .hero .button { margin-top: 32px; }
+    .hero .button {
+      margin-top: 32px;
+    }
 
-    /* SECTIONS */
+    /* =========================
+       SECTIONS
+    ========================= */
 
-    section.content { padding: 85px 0; }
+    section.content {
+      padding: 85px 0;
+    }
 
     .section-heading {
       text-align: center;
@@ -194,9 +235,13 @@
       margin-top: 0;
     }
 
-    .panel p { color: var(--muted); }
+    .panel p {
+      color: var(--muted);
+    }
 
-    /* UPCOMING SESSIONS */
+    /* =========================
+       UPCOMING SESSIONS
+    ========================= */
 
     .sessions-grid {
       display: grid;
@@ -289,14 +334,17 @@
       font-size: .75rem;
     }
 
-    /* GAME LIBRARY */
+    /* =========================
+       GAME LIBRARY
+    ========================= */
 
     #games {
-      background: radial-gradient(
-        ellipse at 50% 50%,
-        rgba(167,85,247,.045),
-        transparent 70%
-      );
+      background:
+        radial-gradient(
+          ellipse at 50% 50%,
+          rgba(167,85,247,.045),
+          transparent 70%
+        );
     }
 
     .library-tools {
@@ -319,7 +367,9 @@
       font-size: .9rem;
     }
 
-    .search-input::placeholder { color: var(--muted); }
+    .search-input::placeholder {
+      color: var(--muted);
+    }
 
     .game-count {
       color: var(--muted);
@@ -354,7 +404,9 @@
       font-weight: 700;
     }
 
-    /* GAME CARDS */
+    /* =========================
+       GAME CARDS
+    ========================= */
 
     .game-grid {
       display: grid;
@@ -433,7 +485,8 @@
       line-height: 1.4;
     }
 
-    .game-link, .archive-link {
+    .game-link,
+    .archive-link {
       align-self: flex-start;
       color: var(--purple-light);
       font-size: .84rem;
@@ -460,11 +513,13 @@
       text-align: center;
     }
 
-    /* PREVIOUS ADVENTURES */
+    /* =========================
+       PREVIOUS ADVENTURES
+    ========================= */
 
     .archive-grid {
       display: grid;
-      grid-template-columns: repeat(3,minmax(0,1fr));
+      grid-template-columns: repeat(3, minmax(0,1fr));
       gap: 22px;
     }
 
@@ -514,7 +569,9 @@
       margin-top: 18px;
     }
 
-    /* FOOTER */
+    /* =========================
+       FOOTER
+    ========================= */
 
     footer {
       text-align: center;
@@ -529,100 +586,173 @@
       text-decoration: none;
     }
 
-    /* RESPONSIVE */
+    /* =========================
+       RESPONSIVE DESIGN
+    ========================= */
 
-    @media (max-width: 900px) {
-      .game-grid,
-      .archive-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
-      }
-    }
-
-    @media (max-width: 700px) {
+    @media (max-width: 1000px) {
       .nav {
         flex-direction: column;
-        padding: 18px 0;
+        padding: 16px 0;
       }
 
       .nav-links {
         justify-content: center;
-        gap: 12px 18px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .game-grid,
+      .archive-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+      }
+    }
+
+    @media (max-width: 700px) {
+      .nav-links {
+        gap: 12px 16px;
       }
 
-      .hero { padding: 75px 0; }
-      section.content { padding: 60px 0; }
-      .panel { padding: 25px; }
-      .upcoming-card { padding: 25px 18px; }
+      .hero {
+        padding: 75px 0;
+      }
+
+      section.content {
+        padding: 60px 0;
+      }
+
+      .panel {
+        padding: 25px;
+      }
+
+      .upcoming-card {
+        padding: 25px 18px;
+      }
     }
 
     @media (max-width: 550px) {
-      .container { width: calc(100% - 28px); }
+      .container {
+        width: calc(100% - 28px);
+      }
 
       .game-grid,
       .archive-grid {
         grid-template-columns: 1fr;
       }
 
-      .search-input { flex-basis: 100%; }
-      .session-details { gap: 10px; }
-      .detail-value { font-size: 1rem; }
+      .search-input {
+        flex-basis: 100%;
+      }
+
+      .session-details {
+        gap: 10px;
+      }
+
+      .detail-value {
+        font-size: 1rem;
+      }
+
+      .nav-links a {
+        font-size: .78rem;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .button,.game-card { transition: none; }
+      html {
+        scroll-behavior: auto;
+      }
+
+      .button,
+      .game-card {
+        transition: none;
+      }
     }
+
   </style>
 </head>
 
 <body>
 
+  <!-- =========================
+       HEADER AND NAVIGATION
+  ========================= -->
+
   <header>
-    <nav class="container nav">
+    <nav class="container nav" aria-label="Main navigation">
+
       <a class="brand"
          href="https://klawdiatv.github.io/The-Parlor/">
         THE <span>PARLOR</span>
       </a>
 
       <div class="nav-links">
-        <a href="#upcoming">Upcoming Events</a>
-        <a href="#games">Game Library</a>
-        <a href="#previous">Past Events</a>
+
+        <a href="https://klawdiatv.github.io/Events/">
+          Events Main Page
+        </a>
+
+        <a href="https://klawdiatv.github.io/Events/Backlog-Adventures/">
+          Backlog Adventures
+        </a>
+
+        <a href="https://klawdiatv.github.io/Community-Games/"
+           class="active"
+           aria-current="page">
+          Community Gaming
+        </a>
+
+        <a href="https://klawdiatv.github.io/Events/The-Parlor-Council/">
+          The Council
+        </a>
+
+        <a href="https://klawdiatv.github.io/Events/Song-Competition/">
+          Wall of Fame
+        </a>
+
         <a href="https://klawdiatv.github.io/The-Parlor/">
           Main Website
         </a>
+
       </div>
     </nav>
   </header>
 
   <main>
-    <!-- HERO -->
+
+    <!-- =========================
+         HERO
+    ========================= -->
 
     <section class="hero">
       <div class="container">
+
         <div class="eyebrow">
           THE PARLOR · COMMUNITY EVENTS
         </div>
 
         <h1>
-          COMMUNITY <span class="purple">GAMES</span>
+          COMMUNITY <span class="purple">GAMING</span>
         </h1>
 
         <p class="subtitle">
           Good games. Questionable teamwork.
-          Excellent company.
+          Great company.
         </p>
 
         <a class="button" href="#games">
           Explore Our Games
         </a>
+
       </div>
     </section>
 
-    <!-- UPCOMING SESSIONS -->
+    <!-- =========================
+         UPCOMING SESSIONS
+    ========================= -->
 
     <section class="content" id="upcoming">
       <div class="container">
+
         <div class="section-heading">
           <div class="eyebrow">01 / WHAT'S NEXT</div>
 
@@ -636,20 +766,27 @@
           </p>
         </div>
 
-        <div id="upcomingSessions"
-             class="sessions-grid"
-             aria-live="polite">
+        <div
+          id="upcomingSessions"
+          class="sessions-grid"
+          aria-live="polite">
+
           <div class="panel">
             <h3>Loading Sessions...</h3>
           </div>
+
         </div>
+
       </div>
     </section>
 
-    <!-- GAME LIBRARY -->
+    <!-- =========================
+         MULTIPLAYER GAME LIBRARY
+    ========================= -->
 
     <section class="content" id="games">
       <div class="container">
+
         <div class="section-heading">
           <div class="eyebrow">02 / WHAT WE PLAY</div>
 
@@ -661,11 +798,12 @@
           <p>
             From cooperative adventures to absolute
             multiplayer chaos, these are the games
-            we're bringing to The Parlor.
+            we're bringing to the community.
           </p>
         </div>
 
         <div class="library-tools">
+
           <input
             id="gameSearch"
             class="search-input"
@@ -673,33 +811,41 @@
             placeholder="Search our multiplayer games..."
             aria-label="Search multiplayer games">
 
-          <span id="gameCount"
-                class="game-count"
-                aria-live="polite">
+          <span
+            id="gameCount"
+            class="game-count"
+            aria-live="polite">
             Loading games...
           </span>
+
         </div>
 
-        <div id="categoryFilters"
-             class="filters"
-             role="group"
-             aria-label="Game categories"></div>
+        <div
+          id="categoryFilters"
+          class="filters"
+          role="group"
+          aria-label="Game categories">
+        </div>
 
-        <div id="gameGrid"
-             class="game-grid"></div>
+        <div id="gameGrid" class="game-grid"></div>
 
-        <div id="libraryMessage"
-             class="library-message"
-             role="status">
+        <div
+          id="libraryMessage"
+          class="library-message"
+          role="status">
           Loading our game library...
         </div>
+
       </div>
     </section>
 
-    <!-- PREVIOUS ADVENTURES -->
+    <!-- =========================
+         PREVIOUS ADVENTURES
+    ========================= -->
 
     <section class="content" id="previous">
       <div class="container">
+
         <div class="section-heading">
           <div class="eyebrow">03 / THE MEMORIES</div>
 
@@ -714,16 +860,24 @@
           </p>
         </div>
 
-        <div id="previousSessions"
-             class="archive-grid"
-             aria-live="polite"></div>
+        <div
+          id="previousSessions"
+          class="archive-grid"
+          aria-live="polite">
+        </div>
 
         <div id="previousMessage" class="panel">
           <h3>Loading Previous Adventures...</h3>
         </div>
+
       </div>
     </section>
+
   </main>
+
+  <!-- =========================
+       FOOTER
+  ========================= -->
 
   <footer>
     <p>
@@ -732,31 +886,49 @@
     </p>
 
     <p>
+      <a href="https://klawdiatv.github.io/Events/">
+        Back to All Events
+      </a>
+      ·
       <a href="https://klawdiatv.github.io/The-Parlor/">
         Main Website
       </a>
     </p>
   </footer>
 
+  <!-- =========================
+       JAVASCRIPT
+  ========================= -->
+
   <script>
+
     document.getElementById("year").textContent =
       new Date().getFullYear();
 
     const GAME_DATA_URL = "data/games.json";
     const SESSION_DATA_URL = "data/sessions.json";
 
-    const gameGrid = document.getElementById("gameGrid");
-    const gameSearch = document.getElementById("gameSearch");
+    const gameGrid =
+      document.getElementById("gameGrid");
+
+    const gameSearch =
+      document.getElementById("gameSearch");
+
     const categoryFilters =
       document.getElementById("categoryFilters");
-    const gameCount = document.getElementById("gameCount");
+
+    const gameCount =
+      document.getElementById("gameCount");
+
     const libraryMessage =
       document.getElementById("libraryMessage");
 
     const upcomingContainer =
       document.getElementById("upcomingSessions");
+
     const previousContainer =
       document.getElementById("previousSessions");
+
     const previousMessage =
       document.getElementById("previousMessage");
 
@@ -770,13 +942,18 @@
     let allGames = [];
     let selectedCategory = "All Games";
 
-    /* UTILITIES */
+    /* =========================
+       URL UTILITIES
+    ========================= */
 
     function safeSteamUrl(raw) {
-      if (typeof raw !== "string" || !raw) return null;
+      if (typeof raw !== "string" || !raw) {
+        return null;
+      }
 
       try {
         const url = new URL(raw);
+
         if (
           url.protocol === "https:" &&
           url.hostname === "store.steampowered.com" &&
@@ -784,6 +961,7 @@
         ) {
           return url.href;
         }
+
       } catch (error) {}
 
       return null;
@@ -800,18 +978,25 @@
     }
 
     function safeImageUrl(raw) {
-      if (typeof raw !== "string" || !raw) return null;
+      if (typeof raw !== "string" || !raw) {
+        return null;
+      }
 
       try {
         const url = new URL(raw);
-        return url.protocol === "https:" ? url.href : null;
+        return url.protocol === "https:"
+          ? url.href
+          : null;
+
       } catch (error) {
         return null;
       }
     }
 
     function safeVideoUrl(raw) {
-      if (typeof raw !== "string" || !raw) return null;
+      if (typeof raw !== "string" || !raw) {
+        return null;
+      }
 
       try {
         const url = new URL(raw);
@@ -829,6 +1014,7 @@
         ) {
           return url.href;
         }
+
       } catch (error) {}
 
       return null;
@@ -860,16 +1046,20 @@
 
       if (!match) return String(date);
 
+      const year = Number(match[1]);
+      const month = Number(match[2]) - 1;
+      const day = Number(match[3]);
+
       const parsed = new Date(
-        Number(match[1]),
-        Number(match[2]) - 1,
-        Number(match[3])
+        year,
+        month,
+        day
       );
 
       if (
-        parsed.getFullYear() !== Number(match[1]) ||
-        parsed.getMonth() !== Number(match[2]) - 1 ||
-        parsed.getDate() !== Number(match[3])
+        parsed.getFullYear() !== year ||
+        parsed.getMonth() !== month ||
+        parsed.getDate() !== day
       ) {
         return String(date);
       }
@@ -881,18 +1071,29 @@
       });
     }
 
-    /* GAME ARTWORK */
+    /* =========================
+       GAME ARTWORK
+    ========================= */
 
     function createGameArtwork(game) {
-      const fallback = document.createElement("span");
+
+      const fallback =
+        document.createElement("span");
+
       fallback.className = "card-icon";
       fallback.setAttribute("aria-hidden", "true");
+
       fallback.textContent =
         CATEGORY_ICONS[game.category] || "🎮";
 
-      const custom = safeImageUrl(game.imageUrl);
-      const steam = safeSteamUrl(game.steamUrl);
-      const appId = getSteamAppId(steam);
+      const custom =
+        safeImageUrl(game.imageUrl);
+
+      const steam =
+        safeSteamUrl(game.steamUrl);
+
+      const appId =
+        getSteamAppId(steam);
 
       const standard = appId
         ? "https://shared.fastly.steamstatic.com/" +
@@ -900,10 +1101,14 @@
           appId + "/header.jpg"
         : null;
 
+      // Custom artwork takes priority.
       const source = custom || standard;
+
       if (!source) return fallback;
 
-      const image = document.createElement("img");
+      const image =
+        document.createElement("img");
+
       image.className = "game-artwork";
       image.alt = game.title + " artwork";
       image.loading = "lazy";
@@ -912,84 +1117,142 @@
 
       image.onerror = () => {
         image.onerror = null;
-        if (image.parentNode) image.replaceWith(fallback);
+
+        if (image.parentNode) {
+          image.replaceWith(fallback);
+        }
       };
 
       return image;
     }
 
-    /* GAME LIBRARY */
+    /* =========================
+       MULTIPLAYER GAME CARDS
+    ========================= */
 
     function createGameCard(game) {
-      const card = document.createElement("article");
+
+      const card =
+        document.createElement("article");
+
       card.className = "game-card";
 
       const image = createGameArtwork(game);
 
-      const title = document.createElement("h3");
+      const title =
+        document.createElement("h3");
+
       title.textContent = game.title;
 
-      const description = document.createElement("p");
+      const description =
+        document.createElement("p");
+
       description.className = "game-description";
       description.textContent =
-        game.description || "Community multiplayer game.";
+        game.description ||
+        "Community multiplayer game.";
 
-      const tags = document.createElement("div");
+      const tags =
+        document.createElement("div");
+
       tags.className = "game-tags";
 
-      addTag(tags, game.category || "Multiplayer");
+      addTag(
+        tags,
+        game.category || "Multiplayer"
+      );
 
-      if (game.platform) addTag(tags, game.platform);
+      if (game.platform) {
+        addTag(tags, game.platform);
+      }
 
       if (
         typeof game.players === "number" &&
         Number.isFinite(game.players) &&
         game.players > 0
       ) {
-        addTag(tags, "Up to " + game.players + " players");
+        addTag(
+          tags,
+          "Up to " + game.players + " players"
+        );
       }
 
-      card.append(image, title, description, tags);
+      card.append(
+        image,
+        title,
+        description,
+        tags
+      );
 
-      const steamUrl = safeSteamUrl(game.steamUrl);
+      const steamUrl =
+        safeSteamUrl(game.steamUrl);
 
       if (steamUrl) {
-        const link = document.createElement("a");
+
+        const link =
+          document.createElement("a");
+
         link.className = "game-link";
         link.href = steamUrl;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
         link.textContent = "View on Steam ↗";
+
         card.appendChild(link);
+
       } else {
-        const note = document.createElement("span");
+
+        const note =
+          document.createElement("span");
+
         note.className = "game-no-link";
-        note.textContent = "Steam link coming soon";
+        note.textContent =
+          "Steam link coming soon";
+
         card.appendChild(note);
       }
 
       return card;
     }
 
+    /* =========================
+       GAME CATEGORIES
+    ========================= */
+
     function renderCategoryFilters() {
+
       const categories = [
         "All Games",
         ...new Set(
-          allGames.map(game => game.category).filter(Boolean)
+          allGames
+            .map(game => game.category)
+            .filter(Boolean)
         )
       ];
 
       categoryFilters.replaceChildren();
 
       categories.forEach(category => {
-        const button = document.createElement("button");
+
+        const button =
+          document.createElement("button");
+
         button.type = "button";
         button.className = "filter-button";
         button.textContent = category;
 
-        const active = selectedCategory === category;
-        button.classList.toggle("active", active);
-        button.setAttribute("aria-pressed", String(active));
+        const active =
+          selectedCategory === category;
+
+        button.classList.toggle(
+          "active",
+          active
+        );
+
+        button.setAttribute(
+          "aria-pressed",
+          String(active)
+        );
 
         button.addEventListener("click", () => {
           selectedCategory = category;
@@ -1001,10 +1264,17 @@
       });
     }
 
+    /* =========================
+       SEARCH AND RENDER GAMES
+    ========================= */
+
     function renderGames() {
-      const query = gameSearch.value.trim().toLowerCase();
+
+      const query =
+        gameSearch.value.trim().toLowerCase();
 
       const filtered = allGames.filter(game => {
+
         const searchable = [
           game.title,
           game.description,
@@ -1028,24 +1298,35 @@
         "Showing " + filtered.length +
         " of " + allGames.length + " games";
 
-      libraryMessage.hidden = filtered.length !== 0;
+      libraryMessage.hidden =
+        filtered.length !== 0;
 
       if (!filtered.length) {
-        libraryMessage.textContent = allGames.length
-          ? "No games match your search. Try another category!"
-          : "No multiplayer games have been added yet.";
+
+        libraryMessage.textContent =
+          allGames.length
+            ? "No games match your search. Try another category!"
+            : "No multiplayer games have been added yet.";
       }
     }
 
+    /* =========================
+       LOAD GAME LIBRARY
+    ========================= */
+
     async function loadGames() {
+
       try {
+
         const response = await fetch(
           GAME_DATA_URL,
           { cache: "no-store" }
         );
 
         if (!response.ok) {
-          throw new Error("Unable to fetch games.json");
+          throw new Error(
+            "Unable to fetch games.json"
+          );
         }
 
         const database = await response.json();
@@ -1060,42 +1341,62 @@
           game.title.trim() !== ""
         );
 
-        allGames.sort((a,b) =>
+        allGames.sort((a, b) =>
           a.title.localeCompare(b.title)
         );
 
         renderCategoryFilters();
         renderGames();
+
       } catch (error) {
+
         console.error(error);
-        gameCount.textContent = "Library unavailable";
+
+        gameCount.textContent =
+          "Library unavailable";
+
         libraryMessage.hidden = false;
+
         libraryMessage.textContent =
           "Unable to load games. Check data/games.json.";
       }
     }
 
-    /* UPCOMING SESSIONS */
+    /* =========================
+       UPCOMING SESSION CARDS
+    ========================= */
 
     function createUpcomingCard(session) {
-      const card = document.createElement("article");
+
+      const card =
+        document.createElement("article");
+
       card.className = "upcoming-card";
 
-      const eyebrow = document.createElement("div");
+      const eyebrow =
+        document.createElement("div");
+
       eyebrow.className = "eyebrow";
       eyebrow.textContent =
-        "THE PARLOR · UPCOMING COMMUNITY SESSION";
+        "UPCOMING MULTIPLAYER SESSION";
 
-      const title = document.createElement("h3");
+      const title =
+        document.createElement("h3");
+
       title.textContent =
-        session.title || "Community Gaming Session";
+        session.title ||
+        "Community Gaming";
 
-const quote = document.createElement("p");
-quote.className = "session-quote";
-quote.textContent =
-  "Good games. Questionable teamwork. Great company.";
+      const quote =
+        document.createElement("p");
 
-      const details = document.createElement("div");
+      quote.className = "session-quote";
+      quote.textContent =
+        "Good games. Questionable teamwork. Great company.";
+
+      const details =
+        document.createElement("div");
+
       details.className = "session-details";
 
       [
@@ -1110,45 +1411,76 @@ quote.textContent =
           label: "Time · Romania"
         }
       ].forEach(item => {
-        const detail = document.createElement("div");
+
+        const detail =
+          document.createElement("div");
+
         detail.className = "session-detail";
 
-        const icon = document.createElement("span");
+        const icon =
+          document.createElement("span");
+
         icon.className = "detail-icon";
         icon.textContent = item.icon;
-        icon.setAttribute("aria-hidden", "true");
+        icon.setAttribute(
+          "aria-hidden",
+          "true"
+        );
 
-        const value = document.createElement("strong");
+        const value =
+          document.createElement("strong");
+
         value.className = "detail-value";
         value.textContent = item.value;
 
-        const label = document.createElement("span");
+        const label =
+          document.createElement("span");
+
         label.className = "detail-label";
         label.textContent = item.label;
 
-        detail.append(icon, value, label);
+        detail.append(
+          icon,
+          value,
+          label
+        );
+
         details.appendChild(detail);
       });
 
-      const question = document.createElement("p");
-      question.textContent = "What are we playing?";
+      const question =
+        document.createElement("p");
 
-      const game = document.createElement("div");
+      question.textContent =
+        "What are we playing?";
+
+      const game =
+        document.createElement("div");
+
       game.className = "session-game";
+
       game.textContent =
         session.game ||
         session.gameSelection ||
         "Game: TBA";
 
-      const description = document.createElement("p");
-      description.className = "session-description";
-      description.textContent = session.description || "";
+      const description =
+        document.createElement("p");
 
-      const status = document.createElement("span");
+      description.className =
+        "session-description";
+
+      description.textContent =
+        session.description || "";
+
+      const status =
+        document.createElement("span");
+
       status.className = "session-status";
+
       status.textContent =
         session.status === "planning"
-          ? "Details To Be Announced"
+          ? "Planning"
           : "Scheduled";
 
       card.append(
@@ -1165,49 +1497,70 @@ quote.textContent =
       return card;
     }
 
+    /* =========================
+       RENDER UPCOMING SESSIONS
+    ========================= */
+
     function renderUpcoming(sessions) {
+
       const upcoming = sessions.filter(session =>
         session.status === "planning" ||
         session.status === "scheduled"
       );
 
-      upcoming.sort((a,b) => {
+      upcoming.sort((a, b) => {
+
         if (!a.date && !b.date) return 0;
         if (!a.date) return 1;
         if (!b.date) return -1;
+
         return a.date.localeCompare(b.date);
       });
 
       upcomingContainer.replaceChildren();
 
       if (!upcoming.length) {
-        const panel = document.createElement("div");
+
+        const panel =
+          document.createElement("div");
+
         panel.className = "panel";
 
-        const title = document.createElement("h3");
-        title.textContent = "Nothing Scheduled Yet";
+        const title =
+          document.createElement("h3");
 
-        const text = document.createElement("p");
+        title.textContent =
+          "Nothing Scheduled Yet";
+
+        const text =
+          document.createElement("p");
+
         text.textContent =
-          "Our next community gaming session " +
-          "will be announced here.";
+          "Our next community gaming session will be announced here.";
 
         panel.append(title, text);
         upcomingContainer.appendChild(panel);
+
         return;
       }
 
-      upcoming.forEach(session =>
+      upcoming.forEach(session => {
+
         upcomingContainer.appendChild(
           createUpcomingCard(session)
-        )
-      );
+        );
+      });
     }
 
-    /* PREVIOUS ADVENTURES */
+    /* =========================
+       PREVIOUS ADVENTURE CARDS
+    ========================= */
 
     function createPreviousCard(session) {
-      const card = document.createElement("article");
+
+      const card =
+        document.createElement("article");
+
       card.className = "archive-card";
 
       const gameData = allGames.find(game =>
@@ -1216,23 +1569,37 @@ quote.textContent =
       );
 
       if (gameData) {
-        card.appendChild(createGameArtwork(gameData));
+        card.appendChild(
+          createGameArtwork(gameData)
+        );
       }
 
-      const type = document.createElement("div");
-      type.className = "archive-type";
-      type.textContent = session.type || "Multiplayer Session";
+      const type =
+        document.createElement("div");
 
-      const title = document.createElement("h3");
+      type.className = "archive-type";
+
+      type.textContent =
+        session.type ||
+        "Multiplayer Session";
+
+      const title =
+        document.createElement("h3");
+
       title.textContent =
         session.game ||
         session.title ||
         "Community Adventure";
 
-      const meta = document.createElement("div");
+      const meta =
+        document.createElement("div");
+
       meta.className = "archive-meta";
 
-      addTag(meta, formatDate(session.date));
+      addTag(
+        meta,
+        formatDate(session.date)
+      );
 
       if (
         Array.isArray(session.players) &&
@@ -1240,36 +1607,67 @@ quote.textContent =
       ) {
         addTag(
           meta,
-          session.players.length + " participants"
+          session.players.length +
+          " participants"
         );
       }
 
-      const description = document.createElement("p");
-      description.textContent =
-        session.description || "Another Parlor adventure.";
+      const description =
+        document.createElement("p");
 
-      const links = document.createElement("div");
+      description.textContent =
+        session.description ||
+        "Another community adventure.";
+
+      const links =
+        document.createElement("div");
+
       links.className = "archive-links";
 
-      const vod = safeVideoUrl(session.vodUrl);
-      const highlight = safeVideoUrl(session.highlightUrl);
+      const vod =
+        safeVideoUrl(session.vodUrl);
 
-      if (vod) addLink(links, vod, "Watch VOD ↗");
-      if (highlight) {
-        addLink(links, highlight, "Watch Highlights ↗");
+      const highlight =
+        safeVideoUrl(session.highlightUrl);
+
+      if (vod) {
+        addLink(
+          links,
+          vod,
+          "Watch VOD ↗"
+        );
       }
 
-      card.append(type, title, meta, description, links);
+      if (highlight) {
+        addLink(
+          links,
+          highlight,
+          "Watch Highlights ↗"
+        );
+      }
+
+      card.append(
+        type,
+        title,
+        meta,
+        description,
+        links
+      );
 
       return card;
     }
 
+    /* =========================
+       RENDER PREVIOUS ADVENTURES
+    ========================= */
+
     function renderPrevious(sessions) {
+
       const previous = sessions.filter(session =>
         session.status === "completed"
       );
 
-      previous.sort((a,b) =>
+      previous.sort((a, b) =>
         String(b.date || "").localeCompare(
           String(a.date || "")
         )
@@ -1279,41 +1677,57 @@ quote.textContent =
         ...previous.map(createPreviousCard)
       );
 
-      previousMessage.hidden = previous.length > 0;
+      previousMessage.hidden =
+        previous.length > 0;
 
       if (!previous.length) {
+
         previousMessage.replaceChildren();
 
-        const title = document.createElement("h3");
-        title.textContent = "Our Story Starts Here";
+        const title =
+          document.createElement("h3");
 
-        const description = document.createElement("p");
+        title.textContent =
+          "Our Story Starts Here";
+
+        const description =
+          document.createElement("p");
+
         description.textContent =
-          "Completed community gaming sessions, " +
-          "spontaneous multiplayer adventures, " +
-          "and highlights will appear here.";
+          "Completed community gaming sessions, spontaneous multiplayer adventures, and highlights will appear here.";
 
-        previousMessage.append(title, description);
+        previousMessage.append(
+          title,
+          description
+        );
       }
     }
 
-    /* LOAD SESSIONS */
+    /* =========================
+       LOAD SESSION DATABASE
+    ========================= */
 
     async function loadSessions() {
+
       try {
+
         const response = await fetch(
           SESSION_DATA_URL,
           { cache: "no-store" }
         );
 
         if (!response.ok) {
-          throw new Error("Unable to fetch sessions.json");
+          throw new Error(
+            "Unable to fetch sessions.json"
+          );
         }
 
         const database = await response.json();
 
         if (!Array.isArray(database.sessions)) {
-          throw new Error("Missing sessions array");
+          throw new Error(
+            "Missing sessions array"
+          );
         }
 
         const sessions = database.sessions.filter(
@@ -1324,26 +1738,38 @@ quote.textContent =
 
         renderUpcoming(sessions);
         renderPrevious(sessions);
+
       } catch (error) {
+
         console.error(error);
 
         upcomingContainer.replaceChildren();
-        const panel = document.createElement("div");
+
+        const panel =
+          document.createElement("div");
+
         panel.className = "panel";
+
         panel.textContent =
-          "Unable to load upcoming sessions. " +
-          "Check data/sessions.json.";
+          "Unable to load upcoming sessions. Check data/sessions.json.";
+
         upcomingContainer.appendChild(panel);
 
         previousMessage.hidden = false;
+
         previousMessage.textContent =
           "Unable to load previous adventures.";
       }
     }
 
-    /* INITIAL LOAD */
+    /* =========================
+       INITIALIZE WEBSITE
+    ========================= */
 
-    gameSearch.addEventListener("input", renderGames);
+    gameSearch.addEventListener(
+      "input",
+      renderGames
+    );
 
     async function initialize() {
       await loadGames();
@@ -1351,6 +1777,8 @@ quote.textContent =
     }
 
     initialize();
+
   </script>
+
 </body>
 </html>
