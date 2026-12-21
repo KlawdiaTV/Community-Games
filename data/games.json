@@ -7,7 +7,7 @@
       "category": "Action & Competitive",
       "description": "Team-based tactical shooting, questionable aim, and competitive chaos.",
       "platform": "Steam",
-      "players": null,
+      "players": 10,
       "steamUrl": "https://store.steampowered.com/app/730/CounterStrike_2/"
     },
     {
@@ -16,7 +16,7 @@
       "category": "Party & Chaos",
       "description": "Find the impostors, complete tasks, and trust absolutely nobody.",
       "platform": "Steam",
-      "players": null,
+      "players": 8,
       "steamUrl": "https://store.steampowered.com/app/945360/Among_Us/"
     },
     {
@@ -25,7 +25,7 @@
       "category": "Survival & Co-op",
       "description": "Relaxing convoy drives and conversations that inevitably get weird.",
       "platform": "Steam",
-      "players": null,
+      "players": 5,
       "steamUrl": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/"
     },
     {
@@ -34,7 +34,7 @@
       "category": "Co-op Horror",
       "description": "Pirate-themed cooperative horror full of monsters, treasure, and chaos.",
       "platform": "Steam",
-      "players": null,
+      "players": 4,
       "steamUrl": "https://store.steampowered.com/app/4317790/Last_Pirates_Die_Together/"
     },
     {
@@ -43,7 +43,7 @@
       "category": "Party & Chaos",
       "description": "Bluff, deceive your friends, and find out who can keep a straight face.",
       "platform": "Steam",
-      "players": null,
+      "players": 4,
       "steamUrl": "https://store.steampowered.com/app/3097560/Liars_Bar/"
     },
     {
@@ -52,7 +52,7 @@
       "category": "Party & Chaos",
       "description": "A colorful hide-and-seek game where blending into the environment is everything.",
       "platform": "Steam",
-      "players": null,
+      "players": 8,
       "steamUrl": "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
     },
     {
@@ -70,7 +70,7 @@
       "category": "Action & Competitive",
       "description": "Plan a heist, grab the loot, and pretend everything is going according to plan.",
       "platform": "Steam",
-      "players": null,
+      "players": 4,
       "steamUrl": "https://store.steampowered.com/app/218620/PAYDAY_2/"
     },
     {
@@ -79,7 +79,7 @@
       "category": "Survival & Co-op",
       "description": "Explore the Wild West together in Red Dead Online.",
       "platform": "Steam",
-      "players": null,
+      "players": 4,
       "steamUrl": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/"
     },
     {
@@ -97,7 +97,7 @@
       "category": "Party & Chaos",
       "description": "Ridiculous physics-based fights, robberies, and multiplayer mayhem.",
       "platform": "Steam",
-      "players": null,
+      "players": 4,
       "steamUrl": "https://store.steampowered.com/app/1206610/Rubber_Bandits/"
     },
     {
@@ -106,7 +106,7 @@
       "category": "Survival & Co-op",
       "description": "Run a supermarket with friends. What could possibly go wrong?",
       "platform": "Steam",
-      "players": null,
+      "players": 8,
       "steamUrl": "https://store.steampowered.com/app/2709570/Supermarket_Together/"
     },
     {
@@ -115,7 +115,7 @@
       "category": "Survival & Co-op",
       "description": "Build, explore, fight monsters, and survive together in a Viking world.",
       "platform": "Steam",
-      "players": null,
+      "players": 10,
       "steamUrl": "https://store.steampowered.com/app/892970/Valheim/"
     },
     {
@@ -124,7 +124,7 @@
       "category": "Party & Chaos",
       "description": "A magical hide-and-seek adventure with witches and hunters.",
       "platform": "Steam",
-      "players": null,
+      "players": 10,
       "steamUrl": "https://store.steampowered.com/app/559650/Witch_It/"
     },
     {
@@ -151,7 +151,7 @@
       "category": "Co-op Horror",
       "description": "Recover valuables with your team while trying to survive the monsters.",
       "platform": "Steam",
-      "players": null,
+      "players": 4,
       "steamUrl": "https://store.steampowered.com/app/3241660/REPO/"
     }
   ]
