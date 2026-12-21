@@ -1090,12 +1090,10 @@
       title.textContent =
         session.title || "Community Gaming Session";
 
-      const quote = document.createElement("p");
-      quote.className = "session-quote";
-      quote.textContent =
-        session.title === "Post-Christmas Gaming Chaos"
-          ? "Christmas is over. The chaos isn't."
-          : "Good games. Questionable teamwork.";
+const quote = document.createElement("p");
+quote.className = "session-quote";
+quote.textContent =
+  "Good games. Questionable teamwork. Great company.";
 
       const details = document.createElement("div");
       details.className = "session-details";
