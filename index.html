@@ -58,8 +58,8 @@
       cursor: pointer;
     }
 
-    button:focus-visible,
     a:focus-visible,
+    button:focus-visible,
     input:focus-visible {
       outline: 2px solid var(--purple-light);
       outline-offset: 3px;
@@ -78,9 +78,7 @@
       color: var(--purple-light);
     }
 
-    /* ==========================
-       NAVIGATION
-    ========================== */
+    /* NAVIGATION */
 
     header {
       position: sticky;
@@ -124,9 +122,7 @@
       color: var(--purple-light);
     }
 
-    /* ==========================
-       HERO
-    ========================== */
+    /* HERO */
 
     .hero {
       text-align: center;
@@ -161,9 +157,7 @@
       font-style: italic;
     }
 
-    /* ==========================
-       BUTTONS
-    ========================== */
+    /* BUTTONS */
 
     .button {
       display: inline-flex;
@@ -186,24 +180,11 @@
       transform: translateY(-2px);
     }
 
-    .button-outline {
-      background: transparent;
-      color: var(--purple-light);
-      border-color: rgba(196,140,255,.55);
-    }
-
-    .button-outline:hover {
-      background: rgba(167,85,247,.15);
-      color: var(--text);
-    }
-
     .hero .button {
       margin-top: 32px;
     }
 
-    /* ==========================
-       PAGE SECTIONS
-    ========================== */
+    /* PAGE SECTIONS */
 
     section.content {
       padding: 85px 0;
@@ -242,9 +223,7 @@
       color: var(--muted);
     }
 
-    /* ==========================
-       GAME LIBRARY
-    ========================== */
+    /* GAME LIBRARY */
 
     #games {
       background: radial-gradient(
@@ -283,9 +262,7 @@
       font-size: .85rem;
     }
 
-    /* ==========================
-       CATEGORY FILTERS
-    ========================== */
+    /* CATEGORY FILTERS */
 
     .filters {
       display: flex;
@@ -316,9 +293,7 @@
       font-weight: 700;
     }
 
-    /* ==========================
-       GAME CARDS
-    ========================== */
+    /* GAME CARDS */
 
     .game-grid {
       display: grid;
@@ -343,9 +318,7 @@
       transform: translateY(-4px);
     }
 
-    /* ==========================
-       STEAM GAME ARTWORK
-    ========================== */
+    /* GAME ARTWORK */
 
     .game-artwork {
       display: block;
@@ -358,8 +331,7 @@
       margin-bottom: 20px;
     }
 
-    /* FALLBACK WHEN STEAM ARTWORK
-       IS NOT AVAILABLE */
+    /* IMAGE FALLBACK */
 
     .card-icon {
       display: flex;
@@ -388,10 +360,6 @@
       margin: 0 0 20px;
     }
 
-    /* ==========================
-       GAME TAGS
-    ========================== */
-
     .game-tags {
       display: flex;
       flex-wrap: wrap;
@@ -408,10 +376,6 @@
       font-size: .73rem;
       line-height: 1.4;
     }
-
-    /* ==========================
-       STEAM LINKS
-    ========================== */
 
     .game-link {
       align-self: flex-start;
@@ -433,10 +397,6 @@
       font-size: .78rem;
     }
 
-    /* ==========================
-       LIBRARY MESSAGES
-    ========================== */
-
     .library-message {
       padding: 35px 20px;
       background: var(--surface);
@@ -446,9 +406,7 @@
       text-align: center;
     }
 
-    /* ==========================
-       FOOTER
-    ========================== */
+    /* FOOTER */
 
     footer {
       text-align: center;
@@ -463,9 +421,7 @@
       text-decoration: none;
     }
 
-    /* ==========================
-       RESPONSIVE DESIGN
-    ========================== */
+    /* RESPONSIVE */
 
     @media (max-width: 900px) {
       .game-grid {
@@ -510,10 +466,6 @@
         padding: 16px;
       }
 
-      .library-tools {
-        gap: 12px;
-      }
-
       .search-input {
         flex-basis: 100%;
       }
@@ -535,9 +487,7 @@
 
 <body>
 
-  <!-- ==========================
-       HEADER
-  ========================== -->
+  <!-- HEADER -->
 
   <header>
     <nav class="container nav">
@@ -561,9 +511,7 @@
 
   <main>
 
-    <!-- ==========================
-         HERO
-    ========================== -->
+    <!-- HERO -->
 
     <section class="hero">
       <div class="container">
@@ -588,15 +536,12 @@
       </div>
     </section>
 
-    <!-- ==========================
-         UPCOMING EVENTS
-    ========================== -->
+    <!-- UPCOMING EVENTS -->
 
     <section class="content" id="upcoming">
       <div class="container">
 
         <div class="section-heading">
-
           <div class="eyebrow">
             01 / WHAT'S NEXT
           </div>
@@ -610,32 +555,26 @@
             Find out what we're playing next and
             when the community is getting together.
           </p>
-
         </div>
 
         <div class="panel">
-
           <h3>Nothing Scheduled Yet</h3>
 
           <p>
             Our next community gaming session
             will be announced here.
           </p>
-
         </div>
 
       </div>
     </section>
 
-    <!-- ==========================
-         MULTIPLAYER GAME LIBRARY
-    ========================== -->
+    <!-- MULTIPLAYER GAME LIBRARY -->
 
     <section class="content" id="games">
       <div class="container">
 
         <div class="section-heading">
-
           <div class="eyebrow">
             02 / WHAT WE PLAY
           </div>
@@ -651,10 +590,7 @@
             these are the games we're
             bringing to The Parlor.
           </p>
-
         </div>
-
-        <!-- SEARCH -->
 
         <div class="library-tools">
 
@@ -674,8 +610,6 @@
 
         </div>
 
-        <!-- CATEGORY FILTERS -->
-
         <div
           id="categoryFilters"
           class="filters"
@@ -683,36 +617,27 @@
           aria-label="Game categories">
         </div>
 
-        <!-- GAME CARDS -->
-
         <div
           id="gameGrid"
           class="game-grid">
         </div>
 
-        <!-- LIBRARY STATUS -->
-
         <div
           id="libraryMessage"
           class="library-message"
           role="status">
-
           Loading our game library...
-
         </div>
 
       </div>
     </section>
 
-    <!-- ==========================
-         PREVIOUS EVENTS
-    ========================== -->
+    <!-- PREVIOUS EVENTS -->
 
     <section class="content" id="previous">
       <div class="container">
 
         <div class="section-heading">
-
           <div class="eyebrow">
             03 / THE MEMORIES
           </div>
@@ -727,18 +652,15 @@
             memorable moments, and questionable
             decisions.
           </p>
-
         </div>
 
         <div class="panel">
-
           <h3>Our Story Starts Here</h3>
 
           <p>
             Completed gaming events and highlights
             will appear here.
           </p>
-
         </div>
 
       </div>
@@ -746,12 +668,9 @@
 
   </main>
 
-  <!-- ==========================
-       FOOTER
-  ========================== -->
+  <!-- FOOTER -->
 
   <footer>
-
     <p>
       &copy; <span id="year"></span>
       The Parlor · KlawdiaTV
@@ -762,29 +681,24 @@
         Main Website
       </a>
     </p>
-
   </footer>
 
-  <!-- ==========================
-       GAME LIBRARY JAVASCRIPT
-  ========================== -->
+  <!-- GAME LIBRARY JAVASCRIPT -->
 
   <script>
     document.getElementById("year").textContent =
       new Date().getFullYear();
 
     /*
-      The library reads:
-      Community-Games/data/games.json
+      Database: data/games.json
 
-      Game artwork is automatically loaded
-      from Steam using the App ID found in
-      each game's steamUrl.
+      Artwork priority:
+      1. Custom game.imageUrl
+      2. Standard Steam header
+      3. Category emoji fallback
 
-      No image uploads are required.
-
-      If Steam artwork fails to load,
-      a category icon is displayed.
+      For incorrect artwork, add an imageUrl
+      to the matching game in games.json.
     */
 
     const DATA_URL = "data/games.json";
@@ -812,12 +726,9 @@
     };
 
     let allGames = [];
-
     let selectedCategory = "All Games";
 
-    /* ==========================
-       VALIDATE STEAM URL
-    ========================== */
+    /* VALIDATE STEAM LINKS */
 
     function safeSteamUrl(raw) {
       if (!raw || typeof raw !== "string") {
@@ -842,9 +753,7 @@
       return null;
     }
 
-    /* ==========================
-       GET STEAM APP ID
-    ========================== */
+    /* GET STEAM APP ID */
 
     function getSteamAppId(steamUrl) {
       if (!steamUrl) {
@@ -865,9 +774,28 @@
       }
     }
 
-    /* ==========================
-       GAME ARTWORK
-    ========================== */
+    /* VALIDATE CUSTOM ARTWORK URL */
+
+    function safeImageUrl(raw) {
+      if (!raw || typeof raw !== "string") {
+        return null;
+      }
+
+      try {
+        const url = new URL(raw);
+
+        if (url.protocol === "https:") {
+          return url.href;
+        }
+
+      } catch (error) {
+        return null;
+      }
+
+      return null;
+    }
+
+    /* CREATE GAME ARTWORK */
 
     function createGameArtwork(game) {
       const fallback =
@@ -883,40 +811,52 @@
       fallback.textContent =
         CATEGORY_ICONS[game.category] || "🎮";
 
-      const steamUrl = safeSteamUrl(game.steamUrl);
+      const customImage =
+        safeImageUrl(game.imageUrl);
 
-      const appId = getSteamAppId(steamUrl);
+      const steamUrl =
+        safeSteamUrl(game.steamUrl);
 
-      if (!appId) {
+      const appId =
+        getSteamAppId(steamUrl);
+
+      const steamImage = appId
+        ? "https://shared.fastly.steamstatic.com/" +
+          "store_item_assets/steam/apps/" +
+          appId + "/header.jpg"
+        : null;
+
+      /*
+        A custom image always takes priority.
+
+        If a custom image is provided but fails,
+        show the fallback icon instead of the
+        potentially incorrect standard Steam art.
+      */
+
+      const source = customImage || steamImage;
+
+      if (!source) {
         return fallback;
       }
 
       const image = document.createElement("img");
 
       image.className = "game-artwork";
-
-      image.alt = game.title + " Steam artwork";
-
+      image.alt = game.title + " game artwork";
       image.loading = "lazy";
-
       image.decoding = "async";
-
-      image.src =
-        "https://shared.fastly.steamstatic.com/" +
-        "store_item_assets/steam/apps/" +
-        appId +
-        "/header.jpg";
+      image.src = source;
 
       image.onerror = () => {
+        image.onerror = null;
         image.replaceWith(fallback);
       };
 
       return image;
     }
 
-    /* ==========================
-       CREATE GAME CARD
-    ========================== */
+    /* CREATE GAME CARD */
 
     function createGameCard(game) {
       const card =
@@ -924,11 +864,8 @@
 
       card.className = "game-card";
 
-      /* OFFICIAL STEAM ARTWORK */
-
-      const artwork = createGameArtwork(game);
-
-      /* GAME TITLE */
+      const artwork =
+        createGameArtwork(game);
 
       const title =
         document.createElement("h3");
@@ -936,13 +873,10 @@
       title.textContent =
         game.title || "Unnamed Game";
 
-      /* GAME DESCRIPTION */
-
       const description =
         document.createElement("p");
 
-      description.className =
-        "game-description";
+      description.className = "game-description";
 
       description.textContent =
         game.description ||
@@ -965,20 +899,17 @@
 
       tags.appendChild(categoryTag);
 
-      /* PLATFORM */
-
       if (game.platform) {
         const platformTag =
           document.createElement("span");
 
         platformTag.className = "game-tag";
 
-        platformTag.textContent = game.platform;
+        platformTag.textContent =
+          game.platform;
 
         tags.appendChild(platformTag);
       }
-
-      /* PLAYER COUNT */
 
       if (
         typeof game.players === "number" &&
@@ -995,8 +926,6 @@
 
         tags.appendChild(playerTag);
       }
-
-      /* ADD MAIN CARD CONTENT */
 
       card.append(
         artwork,
@@ -1015,13 +944,9 @@
           document.createElement("a");
 
         link.className = "game-link";
-
         link.href = steamUrl;
-
         link.target = "_blank";
-
         link.rel = "noopener noreferrer";
-
         link.textContent = "View on Steam ↗";
 
         card.appendChild(link);
@@ -1041,9 +966,7 @@
       return card;
     }
 
-    /* ==========================
-       CATEGORY FILTER BUTTONS
-    ========================== */
+    /* CATEGORY FILTERS */
 
     function renderCategoryFilters() {
       const categories = [
@@ -1062,9 +985,7 @@
           document.createElement("button");
 
         button.type = "button";
-
         button.className = "filter-button";
-
         button.textContent = category;
 
         const active =
@@ -1082,9 +1003,7 @@
 
         button.addEventListener("click", () => {
           selectedCategory = category;
-
           renderCategoryFilters();
-
           renderGames();
         });
 
@@ -1092,9 +1011,7 @@
       });
     }
 
-    /* ==========================
-       SEARCH AND FILTER GAMES
-    ========================== */
+    /* SEARCH AND FILTER */
 
     function renderGames() {
       const query = gameSearch.value
@@ -1123,11 +1040,7 @@
         return matchesSearch && matchesCategory;
       });
 
-      /* CLEAR PREVIOUS CARDS */
-
       gameGrid.replaceChildren();
-
-      /* ADD MATCHING GAMES */
 
       filtered.forEach(game => {
         gameGrid.appendChild(
@@ -1135,16 +1048,12 @@
         );
       });
 
-      /* GAME COUNT */
-
       gameCount.textContent =
         "Showing " +
         filtered.length +
         " of " +
         allGames.length +
         " games";
-
-      /* EMPTY STATE */
 
       libraryMessage.hidden =
         filtered.length > 0;
@@ -1157,9 +1066,7 @@
       }
     }
 
-    /* ==========================
-       LOAD THE GAME DATABASE
-    ========================== */
+    /* LOAD DATABASE */
 
     async function loadGames() {
       try {
@@ -1189,16 +1096,11 @@
           game.title.trim() !== ""
         );
 
-        /* SORT GAMES ALPHABETICALLY */
-
         allGames.sort((a, b) =>
           a.title.localeCompare(b.title)
         );
 
-        /* BUILD THE LIBRARY */
-
         renderCategoryFilters();
-
         renderGames();
 
       } catch (error) {
@@ -1218,21 +1120,12 @@
       }
     }
 
-    /* ==========================
-       SEARCH INPUT
-    ========================== */
-
     gameSearch.addEventListener(
       "input",
       renderGames
     );
 
-    /* ==========================
-       INITIAL LOAD
-    ========================== */
-
     loadGames();
-
   </script>
 
 </body>
