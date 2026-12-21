@@ -35,7 +35,8 @@
       "description": "Pirate-themed cooperative horror full of monsters, treasure, and chaos.",
       "platform": "Steam",
       "players": 4,
-      "steamUrl": "https://store.steampowered.com/app/4317790/Last_Pirates_Die_Together/"
+      "steamUrl": "https://store.steampowered.com/app/4317790/Last_Pirates_Die_Together/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4317790/2696bf7eb7fa4c0e5c1d107eacfecfbdac5d342f/header_alt_assets_6.jpg?t=1796908841"
     },
     {
       "id": "liars-bar",
@@ -53,7 +54,8 @@
       "description": "A colorful hide-and-seek game where blending into the environment is everything.",
       "platform": "Steam",
       "players": 8,
-      "steamUrl": "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
+      "steamUrl": "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg?t=1789464996"
     },
     {
       "id": "mimesis",
@@ -62,7 +64,8 @@
       "description": "Cooperative horror where monsters can imitate your teammates.",
       "platform": "Steam",
       "players": 4,
-      "steamUrl": "https://store.steampowered.com/app/2827200/MIMESIS/"
+      "steamUrl": "https://store.steampowered.com/app/2827200/MIMESIS/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2827200/8a2a6edc97fbf23ea6941974bdf4ed9a6ab34eb4/header.jpg?t=1795077939"
     },
     {
       "id": "payday-2",
@@ -89,7 +92,8 @@
       "description": "Multiplayer robberies, looting, survival, and daring escapes.",
       "platform": "Steam",
       "players": null,
-      "steamUrl": "https://store.steampowered.com/app/4262460/ROB_RUN/"
+      "steamUrl": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062"
     },
     {
       "id": "rubber-bandits",
@@ -143,7 +147,8 @@
       "description": "Sinister multiplayer mini-games involving bluffing, sabotage, and risky decisions.",
       "platform": "Steam",
       "players": 5,
-      "steamUrl": "https://store.steampowered.com/app/4661070/HANDS_OVER/"
+      "steamUrl": "https://store.steampowered.com/app/4661070/HANDS_OVER/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4661070/fdcfa63ee7ad59443870666772fda43321bb90f6/header.jpg?t=1797596967"
     },
     {
       "id": "repo",
@@ -151,7 +156,7 @@
       "category": "Co-op Horror",
       "description": "Recover valuables with your team while trying to survive the monsters.",
       "platform": "Steam",
-      "players": 4,
+      "players": 6,
       "steamUrl": "https://store.steampowered.com/app/3241660/REPO/"
     }
   ]
