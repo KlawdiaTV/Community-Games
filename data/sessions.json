@@ -1,1 +1,19 @@
-
+{
+  "sessions": [
+    {
+      "id": "post-christmas-gaming-chaos",
+      "title": "Post-Christmas Gaming Chaos",
+      "date": "",
+      "time": "",
+      "timezone": "Europe/Bucharest",
+      "type": "Scheduled Community Event",
+      "status": "planning",
+      "game": "",
+      "gameSelection": "Community's Choice",
+      "description": "Christmas is over. The chaos isn't. Join The Parlor for some multiplayer gaming. We'll choose what to play together!",
+      "players": [],
+      "vodUrl": "",
+      "highlightUrl": ""
+    }
+  ]
+}
