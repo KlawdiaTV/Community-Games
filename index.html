@@ -6,349 +6,575 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0c0c14">
   <meta name="description" content="The Parlor Community Games: multiplayer library, upcoming sessions and past adventures.">
+
   <title>Community Games | The Parlor</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --bg:#0c0c14;
-      --surface:#151625;
-      --surface-2:#1a2340;
-      --purple:#a755f7;
-      --purple-light:#c48cff;
-      --text:#f8f4ef;
-      --muted:#b8b4c5;
-      --border:rgba(248,244,239,.14);
+      --bg: #0c0c14;
+      --surface: #151625;
+      --surface-2: #1a2340;
+      --purple: #a755f7;
+      --purple-light: #c48cff;
+      --text: #f8f4ef;
+      --muted: #b8b4c5;
+      --border: rgba(248,244,239,.14);
     }
 
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; scroll-padding-top:100px; }
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 105px;
+    }
+
     body {
-      margin:0;
-      background:var(--bg);
-      color:var(--text);
-      font-family:Arial,Helvetica,sans-serif;
-      line-height:1.65;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
     }
-    h1,h2,h3,.brand { font-family:"Cinzel",Georgia,serif; }
-    a { color:inherit; }
-    button,input { font:inherit; }
-    button { cursor:pointer; }
-    [hidden] { display:none !important; }
-    a:focus-visible,button:focus-visible,input:focus-visible {
-      outline:2px solid var(--purple-light);
-      outline-offset:3px;
+
+    h1, h2, h3, .brand {
+      font-family: "Cinzel", Georgia, serif;
     }
+
+    a { color: inherit; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    [hidden] { display: none !important; }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--purple-light);
+      outline-offset: 3px;
+    }
+
     .container {
-      width:min(1120px,calc(100% - 40px));
-      margin:auto;
+      width: min(1120px, calc(100% - 40px));
+      margin: auto;
     }
-    .purple { color:var(--purple-light); }
+
+    .purple { color: var(--purple-light); }
 
     /* NAVIGATION */
+
     header {
-      position:sticky;
-      top:0;
-      z-index:20;
-      background:rgba(12,12,20,.95);
-      backdrop-filter:blur(14px);
-      border-bottom:1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(12,12,20,.95);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
     }
+
     .nav {
-      min-height:76px;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:20px;
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
     }
+
     .brand {
-      font-weight:800;
-      text-decoration:none;
+      font-weight: 800;
+      text-decoration: none;
     }
-    .brand span { color:var(--purple-light); }
+
+    .brand span { color: var(--purple-light); }
+
     .nav-links {
-      display:flex;
-      gap:12px 22px;
-      flex-wrap:wrap;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 22px;
     }
+
     .nav-links a {
-      color:var(--muted);
-      font-size:.9rem;
-      text-decoration:none;
+      color: var(--muted);
+      font-size: .9rem;
+      text-decoration: none;
     }
-    .nav-links a:hover { color:var(--purple-light); }
+
+    .nav-links a:hover { color: var(--purple-light); }
 
     /* HERO */
+
     .hero {
-      text-align:center;
-      padding:110px 0 100px;
-      background:radial-gradient(
+      text-align: center;
+      padding: 110px 0 100px;
+      background: radial-gradient(
         ellipse at 50% 20%,
         rgba(167,85,247,.25),
         transparent 65%
       );
     }
+
     .eyebrow {
-      text-transform:uppercase;
-      letter-spacing:.16em;
-      font-size:.78rem;
-      font-weight:800;
-      color:var(--purple-light);
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      font-size: .78rem;
+      font-weight: 800;
+      color: var(--purple-light);
     }
+
     .hero h1 {
-      font-size:clamp(2.4rem,6vw,4.8rem);
-      line-height:1.2;
-      margin:22px 0;
+      font-size: clamp(2.4rem, 6vw, 4.8rem);
+      line-height: 1.2;
+      margin: 22px 0;
     }
+
     .subtitle {
-      max-width:700px;
-      margin:auto;
-      color:var(--muted);
-      font-family:"Cormorant Garamond",Georgia,serif;
-      font-size:clamp(1.4rem,3vw,1.9rem);
-      font-style:italic;
+      max-width: 700px;
+      margin: auto;
+      color: var(--muted);
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+      font-style: italic;
     }
+
     .button {
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      padding:12px 25px;
-      border-radius:999px;
-      background:var(--purple);
-      color:white;
-      text-decoration:none;
-      font-weight:700;
-      font-size:.9rem;
-      transition:background .2s,transform .2s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 25px;
+      border-radius: 999px;
+      border: 1px solid var(--purple);
+      background: var(--purple);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: .9rem;
+      transition: background .2s, transform .2s;
     }
+
     .button:hover {
-      background:var(--purple-light);
-      color:var(--bg);
-      transform:translateY(-2px);
+      background: var(--purple-light);
+      color: var(--bg);
+      transform: translateY(-2px);
     }
-    .hero .button { margin-top:32px; }
+
+    .hero .button { margin-top: 32px; }
 
     /* SECTIONS */
-    section.content { padding:85px 0; }
-    .section-heading {
-      text-align:center;
-      margin-bottom:40px;
-    }
-    .section-heading h2 {
-      font-size:clamp(1.8rem,4vw,2.7rem);
-      margin:12px 0;
-    }
-    .section-heading p {
-      max-width:680px;
-      margin:auto;
-      color:var(--muted);
-    }
-    .panel {
-      background:var(--surface);
-      border:1px solid var(--border);
-      border-radius:20px;
-      padding:34px;
-      text-align:center;
-    }
-    .panel h3 {
-      color:var(--purple-light);
-      margin-top:0;
-    }
-    .panel p { color:var(--muted); }
 
-    /* LIBRARY */
+    section.content { padding: 85px 0; }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      margin: 12px 0;
+    }
+
+    .section-heading p {
+      max-width: 680px;
+      margin: auto;
+      color: var(--muted);
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 34px;
+      text-align: center;
+    }
+
+    .panel h3 {
+      color: var(--purple-light);
+      margin-top: 0;
+    }
+
+    .panel p { color: var(--muted); }
+
+    /* UPCOMING SESSIONS */
+
+    .sessions-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .upcoming-card {
+      background:
+        radial-gradient(
+          ellipse at 50% 0%,
+          rgba(167,85,247,.12),
+          transparent 65%
+        ),
+        var(--surface);
+      border: 1px solid rgba(196,140,255,.25);
+      border-radius: 22px;
+      padding: 34px;
+      text-align: center;
+    }
+
+    .upcoming-card h3 {
+      font-size: clamp(1.35rem, 3vw, 2rem);
+      margin: 12px 0;
+    }
+
+    .session-quote {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.6rem;
+      font-style: italic;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .session-details {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin: 30px auto;
+      max-width: 650px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 25px 0;
+    }
+
+    .session-detail {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .detail-icon {
+      color: var(--purple-light);
+      font-size: 1.5rem;
+    }
+
+    .detail-value {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .detail-label {
+      color: var(--muted);
+      font-size: .8rem;
+    }
+
+    .session-game {
+      color: var(--purple-light);
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .session-description {
+      color: var(--muted);
+      max-width: 650px;
+      margin: 12px auto;
+      font-size: .92rem;
+    }
+
+    .session-status {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(196,140,255,.3);
+      background: rgba(167,85,247,.1);
+      color: var(--purple-light);
+      font-size: .75rem;
+    }
+
+    /* GAME LIBRARY */
+
     #games {
-      background:radial-gradient(
+      background: radial-gradient(
         ellipse at 50% 50%,
         rgba(167,85,247,.045),
         transparent 70%
       );
     }
+
     .library-tools {
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      flex-wrap:wrap;
-      gap:18px;
-      margin-bottom:20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 20px;
     }
+
     .search-input {
-      flex:1 1 300px;
-      min-width:0;
-      padding:14px 18px;
-      border:1px solid var(--border);
-      border-radius:13px;
-      background:var(--surface);
-      color:var(--text);
-      font-size:.9rem;
+      flex: 1 1 300px;
+      min-width: 0;
+      padding: 14px 18px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: .9rem;
     }
-    .search-input::placeholder { color:var(--muted); }
+
+    .search-input::placeholder { color: var(--muted); }
+
     .game-count {
-      color:var(--muted);
-      font-size:.85rem;
+      color: var(--muted);
+      font-size: .85rem;
     }
+
     .filters {
-      display:flex;
-      gap:10px;
-      flex-wrap:wrap;
-      margin-bottom:30px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
     }
+
     .filter-button {
-      padding:9px 16px;
-      background:var(--surface);
-      color:var(--muted);
-      border:1px solid var(--border);
-      border-radius:999px;
-      font-size:.8rem;
-      transition:.2s;
+      padding: 9px 16px;
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: .8rem;
     }
+
     .filter-button:hover {
-      color:var(--text);
-      border-color:var(--purple-light);
+      color: var(--text);
+      border-color: var(--purple-light);
     }
+
     .filter-button.active {
-      background:var(--purple);
-      color:white;
-      border-color:var(--purple);
-      font-weight:700;
+      background: var(--purple);
+      color: white;
+      border-color: var(--purple);
+      font-weight: 700;
     }
 
     /* GAME CARDS */
+
     .game-grid {
-      display:grid;
-      grid-template-columns:repeat(3,minmax(0,1fr));
-      gap:22px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 22px;
     }
+
     .game-card {
-      display:flex;
-      flex-direction:column;
-      min-width:0;
-      padding:18px;
-      background:var(--surface);
-      border:1px solid var(--border);
-      border-radius:20px;
-      overflow:hidden;
-      transition:transform .2s,border-color .2s;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform .2s, border-color .2s;
     }
+
     .game-card:hover {
-      transform:translateY(-4px);
-      border-color:rgba(196,140,255,.5);
+      transform: translateY(-4px);
+      border-color: rgba(196,140,255,.5);
     }
+
     .game-artwork {
-      display:block;
-      width:100%;
-      aspect-ratio:460/215;
-      object-fit:cover;
-      background:var(--surface-2);
-      border:1px solid var(--border);
-      border-radius:12px;
-      margin-bottom:20px;
+      display: block;
+      width: 100%;
+      aspect-ratio: 460 / 215;
+      object-fit: cover;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 20px;
     }
+
     .card-icon {
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      width:100%;
-      aspect-ratio:460/215;
-      background:rgba(167,85,247,.12);
-      color:var(--purple-light);
-      border-radius:12px;
-      font-size:2.4rem;
-      margin-bottom:20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      aspect-ratio: 460 / 215;
+      background: rgba(167,85,247,.12);
+      border-radius: 12px;
+      font-size: 2.4rem;
+      margin-bottom: 20px;
     }
+
     .game-card h3 {
-      margin:0 0 10px;
-      font-size:1.1rem;
-      line-height:1.4;
-      overflow-wrap:anywhere;
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
     }
+
     .game-description {
-      flex:1;
-      color:var(--muted);
-      font-size:.87rem;
-      margin:0 0 20px;
+      flex: 1;
+      color: var(--muted);
+      font-size: .87rem;
+      margin: 0 0 20px;
     }
+
     .game-tags {
-      display:flex;
-      gap:7px;
-      flex-wrap:wrap;
-      margin-bottom:20px;
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
     }
+
     .game-tag {
-      padding:5px 10px;
-      background:rgba(167,85,247,.09);
-      border:1px solid rgba(196,140,255,.2);
-      border-radius:999px;
-      color:var(--purple-light);
-      font-size:.73rem;
-      line-height:1.4;
+      padding: 5px 10px;
+      background: rgba(167,85,247,.09);
+      border: 1px solid rgba(196,140,255,.2);
+      border-radius: 999px;
+      color: var(--purple-light);
+      font-size: .73rem;
+      line-height: 1.4;
     }
-    .game-link {
-      align-self:flex-start;
-      color:var(--purple-light);
-      font-size:.84rem;
-      font-weight:700;
-      text-decoration:none;
+
+    .game-link, .archive-link {
+      align-self: flex-start;
+      color: var(--purple-light);
+      font-size: .84rem;
+      font-weight: 700;
+      text-decoration: none;
     }
-    .game-link:hover { text-decoration:underline; }
+
+    .game-link:hover,
+    .archive-link:hover {
+      text-decoration: underline;
+    }
+
     .game-no-link {
-      color:var(--muted);
-      font-size:.78rem;
+      color: var(--muted);
+      font-size: .78rem;
     }
+
     .library-message {
-      padding:35px 20px;
-      background:var(--surface);
-      border:1px solid var(--border);
-      border-radius:18px;
-      color:var(--muted);
-      text-align:center;
+      padding: 35px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* PREVIOUS ADVENTURES */
+
+    .archive-grid {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 22px;
+    }
+
+    .archive-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      min-width: 0;
+    }
+
+    .archive-card .game-artwork,
+    .archive-card .card-icon {
+      margin-bottom: 15px;
+    }
+
+    .archive-card h3 {
+      font-size: 1.05rem;
+      margin: 12px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .archive-card p {
+      color: var(--muted);
+      font-size: .86rem;
+    }
+
+    .archive-type {
+      color: var(--purple-light);
+      font-size: .75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    .archive-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    .archive-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 18px;
     }
 
     /* FOOTER */
+
     footer {
-      text-align:center;
-      border-top:1px solid var(--border);
-      padding:35px 20px;
-      color:var(--muted);
-      font-size:.85rem;
-    }
-    footer a {
-      color:var(--purple-light);
-      text-decoration:none;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      padding: 35px 20px;
+      color: var(--muted);
+      font-size: .85rem;
     }
 
-    @media(max-width:900px) {
-      .game-grid {
-        grid-template-columns:repeat(2,minmax(0,1fr));
+    footer a {
+      color: var(--purple-light);
+      text-decoration: none;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .game-grid,
+      .archive-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
       }
     }
-    @media(max-width:700px) {
+
+    @media (max-width: 700px) {
       .nav {
-        flex-direction:column;
-        padding:18px 0;
+        flex-direction: column;
+        padding: 18px 0;
       }
+
       .nav-links {
-        justify-content:center;
-        gap:12px 18px;
+        justify-content: center;
+        gap: 12px 18px;
       }
-      .hero { padding:75px 0; }
-      section.content { padding:60px 0; }
-      .panel { padding:25px; }
+
+      .hero { padding: 75px 0; }
+      section.content { padding: 60px 0; }
+      .panel { padding: 25px; }
+      .upcoming-card { padding: 25px 18px; }
     }
-    @media(max-width:550px) {
-      .container { width:calc(100% - 28px); }
-      .game-grid { grid-template-columns:1fr; }
-      .game-card { padding:16px; }
-      .search-input { flex-basis:100%; }
+
+    @media (max-width: 550px) {
+      .container { width: calc(100% - 28px); }
+
+      .game-grid,
+      .archive-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .search-input { flex-basis: 100%; }
+      .session-details { gap: 10px; }
+      .detail-value { font-size: 1rem; }
     }
-    @media(prefers-reduced-motion:reduce) {
-      html { scroll-behavior:auto; }
-      .button,.game-card,.filter-button { transition:none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button,.game-card { transition: none; }
     }
   </style>
 </head>
+
 <body>
 
   <header>
@@ -371,18 +597,22 @@
 
   <main>
     <!-- HERO -->
+
     <section class="hero">
       <div class="container">
         <div class="eyebrow">
           THE PARLOR · COMMUNITY EVENTS
         </div>
+
         <h1>
           COMMUNITY <span class="purple">GAMES</span>
         </h1>
+
         <p class="subtitle">
           Good games. Questionable teamwork.
           Excellent company.
         </p>
+
         <a class="button" href="#games">
           Explore Our Games
         </a>
@@ -390,35 +620,44 @@
     </section>
 
     <!-- UPCOMING SESSIONS -->
+
     <section class="content" id="upcoming">
       <div class="container">
         <div class="section-heading">
           <div class="eyebrow">01 / WHAT'S NEXT</div>
-          <h2>Upcoming <span class="purple">Sessions</span></h2>
+
+          <h2>
+            Upcoming <span class="purple">Sessions</span>
+          </h2>
+
           <p>
             Find out what we're playing next and
             when the community is getting together.
           </p>
         </div>
-        <div class="panel">
-          <h3>Nothing Scheduled Yet</h3>
-          <p>
-            Our next community gaming session
-            will be announced here.
-          </p>
+
+        <div id="upcomingSessions"
+             class="sessions-grid"
+             aria-live="polite">
+          <div class="panel">
+            <h3>Loading Sessions...</h3>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- MULTIPLAYER LIBRARY -->
+    <!-- GAME LIBRARY -->
+
     <section class="content" id="games">
       <div class="container">
         <div class="section-heading">
           <div class="eyebrow">02 / WHAT WE PLAY</div>
+
           <h2>
             Multiplayer
             <span class="purple">Game Library</span>
           </h2>
+
           <p>
             From cooperative adventures to absolute
             multiplayer chaos, these are the games
@@ -433,6 +672,7 @@
             type="search"
             placeholder="Search our multiplayer games..."
             aria-label="Search multiplayer games">
+
           <span id="gameCount"
                 class="game-count"
                 aria-live="polite">
@@ -456,26 +696,30 @@
       </div>
     </section>
 
-    <!-- PREVIOUS EVENTS -->
+    <!-- PREVIOUS ADVENTURES -->
+
     <section class="content" id="previous">
       <div class="container">
         <div class="section-heading">
           <div class="eyebrow">03 / THE MEMORIES</div>
+
           <h2>
             Previous
             <span class="purple">Adventures</span>
           </h2>
+
           <p>
-            A collection of community gaming sessions,
-            memorable moments, and questionable decisions.
+            The games ended. The questionable
+            decisions live on.
           </p>
         </div>
-        <div class="panel">
-          <h3>Our Story Starts Here</h3>
-          <p>
-            Completed gaming events and highlights
-            will appear here.
-          </p>
+
+        <div id="previousSessions"
+             class="archive-grid"
+             aria-live="polite"></div>
+
+        <div id="previousMessage" class="panel">
+          <h3>Loading Previous Adventures...</h3>
         </div>
       </div>
     </section>
@@ -486,6 +730,7 @@
       &copy; <span id="year"></span>
       The Parlor · KlawdiaTV
     </p>
+
     <p>
       <a href="https://klawdiatv.github.io/The-Parlor/">
         Main Website
@@ -497,18 +742,23 @@
     document.getElementById("year").textContent =
       new Date().getFullYear();
 
-    const DATA_URL = "data/games.json";
+    const GAME_DATA_URL = "data/games.json";
+    const SESSION_DATA_URL = "data/sessions.json";
 
-    const gameGrid =
-      document.getElementById("gameGrid");
-    const gameSearch =
-      document.getElementById("gameSearch");
+    const gameGrid = document.getElementById("gameGrid");
+    const gameSearch = document.getElementById("gameSearch");
     const categoryFilters =
       document.getElementById("categoryFilters");
-    const gameCount =
-      document.getElementById("gameCount");
+    const gameCount = document.getElementById("gameCount");
     const libraryMessage =
       document.getElementById("libraryMessage");
+
+    const upcomingContainer =
+      document.getElementById("upcomingSessions");
+    const previousContainer =
+      document.getElementById("previousSessions");
+    const previousMessage =
+      document.getElementById("previousMessage");
 
     const CATEGORY_ICONS = {
       "Party & Chaos": "🎲",
@@ -520,8 +770,11 @@
     let allGames = [];
     let selectedCategory = "All Games";
 
+    /* UTILITIES */
+
     function safeSteamUrl(raw) {
       if (typeof raw !== "string" || !raw) return null;
+
       try {
         const url = new URL(raw);
         if (
@@ -532,19 +785,23 @@
           return url.href;
         }
       } catch (error) {}
+
       return null;
     }
 
     function getSteamAppId(steamUrl) {
       if (!steamUrl) return null;
+
       const match = new URL(steamUrl).pathname.match(
         /^\/app\/(\d+)(?:\/|$)/
       );
+
       return match ? match[1] : null;
     }
 
     function safeImageUrl(raw) {
       if (typeof raw !== "string" || !raw) return null;
+
       try {
         const url = new URL(raw);
         return url.protocol === "https:" ? url.href : null;
@@ -552,6 +809,79 @@
         return null;
       }
     }
+
+    function safeVideoUrl(raw) {
+      if (typeof raw !== "string" || !raw) return null;
+
+      try {
+        const url = new URL(raw);
+        const host = url.hostname.toLowerCase();
+
+        if (
+          url.protocol === "https:" &&
+          (
+            host === "youtube.com" ||
+            host.endsWith(".youtube.com") ||
+            host === "youtu.be" ||
+            host === "twitch.tv" ||
+            host.endsWith(".twitch.tv")
+          )
+        ) {
+          return url.href;
+        }
+      } catch (error) {}
+
+      return null;
+    }
+
+    function addTag(container, value) {
+      const tag = document.createElement("span");
+      tag.className = "game-tag";
+      tag.textContent = value;
+      container.appendChild(tag);
+    }
+
+    function addLink(container, url, label) {
+      const link = document.createElement("a");
+      link.className = "archive-link";
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = label;
+      container.appendChild(link);
+    }
+
+    function formatDate(date) {
+      if (!date) return "TBA";
+
+      const match = String(date).match(
+        /^(\d{4})-(\d{2})-(\d{2})$/
+      );
+
+      if (!match) return String(date);
+
+      const parsed = new Date(
+        Number(match[1]),
+        Number(match[2]) - 1,
+        Number(match[3])
+      );
+
+      if (
+        parsed.getFullYear() !== Number(match[1]) ||
+        parsed.getMonth() !== Number(match[2]) - 1 ||
+        parsed.getDate() !== Number(match[3])
+      ) {
+        return String(date);
+      }
+
+      return parsed.toLocaleDateString("en-GB", {
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      });
+    }
+
+    /* GAME ARTWORK */
 
     function createGameArtwork(game) {
       const fallback = document.createElement("span");
@@ -580,22 +910,15 @@
       image.decoding = "async";
       image.src = source;
 
-      image.onerror = function() {
+      image.onerror = () => {
         image.onerror = null;
-        if (image.parentNode) {
-          image.replaceWith(fallback);
-        }
+        if (image.parentNode) image.replaceWith(fallback);
       };
 
       return image;
     }
 
-    function addTag(container, text) {
-      const tag = document.createElement("span");
-      tag.className = "game-tag";
-      tag.textContent = text;
-      container.appendChild(tag);
-    }
+    /* GAME LIBRARY */
 
     function createGameCard(game) {
       const card = document.createElement("article");
@@ -616,9 +939,7 @@
 
       addTag(tags, game.category || "Multiplayer");
 
-      if (game.platform) {
-        addTag(tags, game.platform);
-      }
+      if (game.platform) addTag(tags, game.platform);
 
       if (
         typeof game.players === "number" &&
@@ -719,7 +1040,7 @@
     async function loadGames() {
       try {
         const response = await fetch(
-          DATA_URL,
+          GAME_DATA_URL,
           { cache: "no-store" }
         );
 
@@ -739,7 +1060,7 @@
           game.title.trim() !== ""
         );
 
-        allGames.sort((a, b) =>
+        allGames.sort((a,b) =>
           a.title.localeCompare(b.title)
         );
 
@@ -754,8 +1075,284 @@
       }
     }
 
+    /* UPCOMING SESSIONS */
+
+    function createUpcomingCard(session) {
+      const card = document.createElement("article");
+      card.className = "upcoming-card";
+
+      const eyebrow = document.createElement("div");
+      eyebrow.className = "eyebrow";
+      eyebrow.textContent =
+        "THE PARLOR · UPCOMING COMMUNITY SESSION";
+
+      const title = document.createElement("h3");
+      title.textContent =
+        session.title || "Community Gaming Session";
+
+      const quote = document.createElement("p");
+      quote.className = "session-quote";
+      quote.textContent =
+        session.title === "Post-Christmas Gaming Chaos"
+          ? "Christmas is over. The chaos isn't."
+          : "Good games. Questionable teamwork.";
+
+      const details = document.createElement("div");
+      details.className = "session-details";
+
+      [
+        {
+          icon: "📅",
+          value: formatDate(session.date),
+          label: "Date"
+        },
+        {
+          icon: "🕒",
+          value: session.time || "TBA",
+          label: "Time · Romania"
+        }
+      ].forEach(item => {
+        const detail = document.createElement("div");
+        detail.className = "session-detail";
+
+        const icon = document.createElement("span");
+        icon.className = "detail-icon";
+        icon.textContent = item.icon;
+        icon.setAttribute("aria-hidden", "true");
+
+        const value = document.createElement("strong");
+        value.className = "detail-value";
+        value.textContent = item.value;
+
+        const label = document.createElement("span");
+        label.className = "detail-label";
+        label.textContent = item.label;
+
+        detail.append(icon, value, label);
+        details.appendChild(detail);
+      });
+
+      const question = document.createElement("p");
+      question.textContent = "What are we playing?";
+
+      const game = document.createElement("div");
+      game.className = "session-game";
+      game.textContent =
+        session.game ||
+        session.gameSelection ||
+        "Game: TBA";
+
+      const description = document.createElement("p");
+      description.className = "session-description";
+      description.textContent = session.description || "";
+
+      const status = document.createElement("span");
+      status.className = "session-status";
+      status.textContent =
+        session.status === "planning"
+          ? "Details To Be Announced"
+          : "Scheduled";
+
+      card.append(
+        eyebrow,
+        title,
+        quote,
+        details,
+        question,
+        game,
+        description,
+        status
+      );
+
+      return card;
+    }
+
+    function renderUpcoming(sessions) {
+      const upcoming = sessions.filter(session =>
+        session.status === "planning" ||
+        session.status === "scheduled"
+      );
+
+      upcoming.sort((a,b) => {
+        if (!a.date && !b.date) return 0;
+        if (!a.date) return 1;
+        if (!b.date) return -1;
+        return a.date.localeCompare(b.date);
+      });
+
+      upcomingContainer.replaceChildren();
+
+      if (!upcoming.length) {
+        const panel = document.createElement("div");
+        panel.className = "panel";
+
+        const title = document.createElement("h3");
+        title.textContent = "Nothing Scheduled Yet";
+
+        const text = document.createElement("p");
+        text.textContent =
+          "Our next community gaming session " +
+          "will be announced here.";
+
+        panel.append(title, text);
+        upcomingContainer.appendChild(panel);
+        return;
+      }
+
+      upcoming.forEach(session =>
+        upcomingContainer.appendChild(
+          createUpcomingCard(session)
+        )
+      );
+    }
+
+    /* PREVIOUS ADVENTURES */
+
+    function createPreviousCard(session) {
+      const card = document.createElement("article");
+      card.className = "archive-card";
+
+      const gameData = allGames.find(game =>
+        game.title.toLowerCase() ===
+        String(session.game || "").toLowerCase()
+      );
+
+      if (gameData) {
+        card.appendChild(createGameArtwork(gameData));
+      }
+
+      const type = document.createElement("div");
+      type.className = "archive-type";
+      type.textContent = session.type || "Multiplayer Session";
+
+      const title = document.createElement("h3");
+      title.textContent =
+        session.game ||
+        session.title ||
+        "Community Adventure";
+
+      const meta = document.createElement("div");
+      meta.className = "archive-meta";
+
+      addTag(meta, formatDate(session.date));
+
+      if (
+        Array.isArray(session.players) &&
+        session.players.length > 0
+      ) {
+        addTag(
+          meta,
+          session.players.length + " participants"
+        );
+      }
+
+      const description = document.createElement("p");
+      description.textContent =
+        session.description || "Another Parlor adventure.";
+
+      const links = document.createElement("div");
+      links.className = "archive-links";
+
+      const vod = safeVideoUrl(session.vodUrl);
+      const highlight = safeVideoUrl(session.highlightUrl);
+
+      if (vod) addLink(links, vod, "Watch VOD ↗");
+      if (highlight) {
+        addLink(links, highlight, "Watch Highlights ↗");
+      }
+
+      card.append(type, title, meta, description, links);
+
+      return card;
+    }
+
+    function renderPrevious(sessions) {
+      const previous = sessions.filter(session =>
+        session.status === "completed"
+      );
+
+      previous.sort((a,b) =>
+        String(b.date || "").localeCompare(
+          String(a.date || "")
+        )
+      );
+
+      previousContainer.replaceChildren(
+        ...previous.map(createPreviousCard)
+      );
+
+      previousMessage.hidden = previous.length > 0;
+
+      if (!previous.length) {
+        previousMessage.replaceChildren();
+
+        const title = document.createElement("h3");
+        title.textContent = "Our Story Starts Here";
+
+        const description = document.createElement("p");
+        description.textContent =
+          "Completed community gaming sessions, " +
+          "spontaneous multiplayer adventures, " +
+          "and highlights will appear here.";
+
+        previousMessage.append(title, description);
+      }
+    }
+
+    /* LOAD SESSIONS */
+
+    async function loadSessions() {
+      try {
+        const response = await fetch(
+          SESSION_DATA_URL,
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error("Unable to fetch sessions.json");
+        }
+
+        const database = await response.json();
+
+        if (!Array.isArray(database.sessions)) {
+          throw new Error("Missing sessions array");
+        }
+
+        const sessions = database.sessions.filter(
+          session =>
+            session &&
+            typeof session.status === "string"
+        );
+
+        renderUpcoming(sessions);
+        renderPrevious(sessions);
+      } catch (error) {
+        console.error(error);
+
+        upcomingContainer.replaceChildren();
+        const panel = document.createElement("div");
+        panel.className = "panel";
+        panel.textContent =
+          "Unable to load upcoming sessions. " +
+          "Check data/sessions.json.";
+        upcomingContainer.appendChild(panel);
+
+        previousMessage.hidden = false;
+        previousMessage.textContent =
+          "Unable to load previous adventures.";
+      }
+    }
+
+    /* INITIAL LOAD */
+
     gameSearch.addEventListener("input", renderGames);
-    loadGames();
+
+    async function initialize() {
+      await loadGames();
+      await loadSessions();
+    }
+
+    initialize();
   </script>
 </body>
 </html>
