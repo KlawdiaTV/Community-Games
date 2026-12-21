@@ -31,7 +31,7 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 85px;
+      scroll-padding-top: 100px;
     }
 
     body {
@@ -78,7 +78,9 @@
       color: var(--purple-light);
     }
 
-    /* NAVIGATION */
+    /* ==========================
+       NAVIGATION
+    ========================== */
 
     header {
       position: sticky;
@@ -122,17 +124,18 @@
       color: var(--purple-light);
     }
 
-    /* HERO */
+    /* ==========================
+       HERO
+    ========================== */
 
     .hero {
       text-align: center;
       padding: 110px 0 100px;
-      background:
-        radial-gradient(
-          ellipse at 50% 20%,
-          rgba(167,85,247,.25),
-          transparent 65%
-        );
+      background: radial-gradient(
+        ellipse at 50% 20%,
+        rgba(167,85,247,.25),
+        transparent 65%
+      );
     }
 
     .eyebrow {
@@ -158,7 +161,9 @@
       font-style: italic;
     }
 
-    /* BUTTONS */
+    /* ==========================
+       BUTTONS
+    ========================== */
 
     .button {
       display: inline-flex;
@@ -196,7 +201,9 @@
       margin-top: 32px;
     }
 
-    /* PAGE SECTIONS */
+    /* ==========================
+       PAGE SECTIONS
+    ========================== */
 
     section.content {
       padding: 85px 0;
@@ -235,15 +242,16 @@
       color: var(--muted);
     }
 
-    /* LIBRARY */
+    /* ==========================
+       GAME LIBRARY
+    ========================== */
 
     #games {
-      background:
-        radial-gradient(
-          ellipse at 50% 50%,
-          rgba(167,85,247,.045),
-          transparent 70%
-        );
+      background: radial-gradient(
+        ellipse at 50% 50%,
+        rgba(167,85,247,.045),
+        transparent 70%
+      );
     }
 
     .library-tools {
@@ -275,6 +283,10 @@
       font-size: .85rem;
     }
 
+    /* ==========================
+       CATEGORY FILTERS
+    ========================== */
+
     .filters {
       display: flex;
       flex-wrap: wrap;
@@ -304,12 +316,14 @@
       font-weight: 700;
     }
 
-    /* GAME CARDS */
+    /* ==========================
+       GAME CARDS
+    ========================== */
 
     .game-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
+      gap: 22px;
     }
 
     .game-card {
@@ -319,26 +333,45 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 25px;
+      padding: 18px;
+      overflow: hidden;
       transition: transform .2s, border-color .2s;
     }
 
     .game-card:hover {
       border-color: rgba(196,140,255,.5);
-      transform: translateY(-3px);
+      transform: translateY(-4px);
     }
 
+    /* ==========================
+       STEAM GAME ARTWORK
+    ========================== */
+
+    .game-artwork {
+      display: block;
+      width: 100%;
+      aspect-ratio: 460 / 215;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      margin-bottom: 20px;
+    }
+
+    /* FALLBACK WHEN STEAM ARTWORK
+       IS NOT AVAILABLE */
+
     .card-icon {
-      display: inline-flex;
+      display: flex;
       align-items: center;
       justify-content: center;
-      width: 43px;
-      height: 43px;
+      width: 100%;
+      aspect-ratio: 460 / 215;
       border-radius: 12px;
       background: rgba(167,85,247,.12);
       color: var(--purple-light);
-      font-size: 1.35rem;
-      margin-bottom: 17px;
+      font-size: 2.4rem;
+      margin-bottom: 20px;
     }
 
     .game-card h3 {
@@ -354,6 +387,10 @@
       font-size: .87rem;
       margin: 0 0 20px;
     }
+
+    /* ==========================
+       GAME TAGS
+    ========================== */
 
     .game-tags {
       display: flex;
@@ -371,6 +408,10 @@
       font-size: .73rem;
       line-height: 1.4;
     }
+
+    /* ==========================
+       STEAM LINKS
+    ========================== */
 
     .game-link {
       align-self: flex-start;
@@ -392,6 +433,10 @@
       font-size: .78rem;
     }
 
+    /* ==========================
+       LIBRARY MESSAGES
+    ========================== */
+
     .library-message {
       padding: 35px 20px;
       background: var(--surface);
@@ -401,7 +446,9 @@
       text-align: center;
     }
 
-    /* FOOTER */
+    /* ==========================
+       FOOTER
+    ========================== */
 
     footer {
       text-align: center;
@@ -416,7 +463,9 @@
       text-decoration: none;
     }
 
-    /* RESPONSIVE */
+    /* ==========================
+       RESPONSIVE DESIGN
+    ========================== */
 
     @media (max-width: 900px) {
       .game-grid {
@@ -458,7 +507,7 @@
       }
 
       .game-card {
-        padding: 22px;
+        padding: 16px;
       }
 
       .library-tools {
@@ -486,7 +535,9 @@
 
 <body>
 
-  <!-- HEADER -->
+  <!-- ==========================
+       HEADER
+  ========================== -->
 
   <header>
     <nav class="container nav">
@@ -510,7 +561,9 @@
 
   <main>
 
-    <!-- HERO -->
+    <!-- ==========================
+         HERO
+    ========================== -->
 
     <section class="hero">
       <div class="container">
@@ -535,39 +588,48 @@
       </div>
     </section>
 
-    <!-- UPCOMING EVENTS -->
+    <!-- ==========================
+         UPCOMING EVENTS
+    ========================== -->
 
     <section class="content" id="upcoming">
       <div class="container">
 
         <div class="section-heading">
+
           <div class="eyebrow">
             01 / WHAT'S NEXT
           </div>
 
           <h2>
-            Upcoming <span class="purple">Sessions</span>
+            Upcoming
+            <span class="purple">Sessions</span>
           </h2>
 
           <p>
             Find out what we're playing next and
             when the community is getting together.
           </p>
+
         </div>
 
         <div class="panel">
+
           <h3>Nothing Scheduled Yet</h3>
 
           <p>
             Our next community gaming session
             will be announced here.
           </p>
+
         </div>
 
       </div>
     </section>
 
-    <!-- MULTIPLAYER GAME LIBRARY -->
+    <!-- ==========================
+         MULTIPLAYER GAME LIBRARY
+    ========================== -->
 
     <section class="content" id="games">
       <div class="container">
@@ -584,9 +646,10 @@
           </h2>
 
           <p>
-            From cooperative adventures to absolute
-            multiplayer chaos, these are the games
-            we're bringing to The Parlor.
+            From cooperative adventures to
+            absolute multiplayer chaos,
+            these are the games we're
+            bringing to The Parlor.
           </p>
 
         </div>
@@ -627,17 +690,23 @@
           class="game-grid">
         </div>
 
+        <!-- LIBRARY STATUS -->
+
         <div
           id="libraryMessage"
           class="library-message"
           role="status">
+
           Loading our game library...
+
         </div>
 
       </div>
     </section>
 
-    <!-- PREVIOUS EVENTS -->
+    <!-- ==========================
+         PREVIOUS EVENTS
+    ========================== -->
 
     <section class="content" id="previous">
       <div class="container">
@@ -677,9 +746,12 @@
 
   </main>
 
-  <!-- FOOTER -->
+  <!-- ==========================
+       FOOTER
+  ========================== -->
 
   <footer>
+
     <p>
       &copy; <span id="year"></span>
       The Parlor · KlawdiaTV
@@ -690,20 +762,29 @@
         Main Website
       </a>
     </p>
+
   </footer>
 
-  <!-- MULTIPLAYER LIBRARY SCRIPT -->
+  <!-- ==========================
+       GAME LIBRARY JAVASCRIPT
+  ========================== -->
 
   <script>
     document.getElementById("year").textContent =
       new Date().getFullYear();
 
     /*
-      Game database:
+      The library reads:
       Community-Games/data/games.json
 
-      To add a game, update games.json.
-      The homepage will load it automatically.
+      Game artwork is automatically loaded
+      from Steam using the App ID found in
+      each game's steamUrl.
+
+      No image uploads are required.
+
+      If Steam artwork fails to load,
+      a category icon is displayed.
     */
 
     const DATA_URL = "data/games.json";
@@ -731,9 +812,12 @@
     };
 
     let allGames = [];
+
     let selectedCategory = "All Games";
 
-    /* VALIDATE STEAM LINKS */
+    /* ==========================
+       VALIDATE STEAM URL
+    ========================== */
 
     function safeSteamUrl(raw) {
       if (!raw || typeof raw !== "string") {
@@ -746,7 +830,7 @@
         if (
           url.protocol === "https:" &&
           url.hostname === "store.steampowered.com" &&
-          url.pathname.startsWith("/app/")
+          /^\/app\/\d+(?:\/|$)/.test(url.pathname)
         ) {
           return url.href;
         }
@@ -758,91 +842,215 @@
       return null;
     }
 
-    /* GAME CARD */
+    /* ==========================
+       GET STEAM APP ID
+    ========================== */
 
-    function createGameCard(game) {
-      const card = document.createElement("article");
-      card.className = "game-card";
+    function getSteamAppId(steamUrl) {
+      if (!steamUrl) {
+        return null;
+      }
 
-      const icon = document.createElement("span");
-      icon.className = "card-icon";
-      icon.setAttribute("aria-hidden", "true");
-      icon.textContent =
+      try {
+        const url = new URL(steamUrl);
+
+        const match = url.pathname.match(
+          /^\/app\/(\d+)(?:\/|$)/
+        );
+
+        return match ? match[1] : null;
+
+      } catch (error) {
+        return null;
+      }
+    }
+
+    /* ==========================
+       GAME ARTWORK
+    ========================== */
+
+    function createGameArtwork(game) {
+      const fallback =
+        document.createElement("span");
+
+      fallback.className = "card-icon";
+
+      fallback.setAttribute(
+        "aria-hidden",
+        "true"
+      );
+
+      fallback.textContent =
         CATEGORY_ICONS[game.category] || "🎮";
 
-      const title = document.createElement("h3");
-      title.textContent = game.title || "Unnamed Game";
+      const steamUrl = safeSteamUrl(game.steamUrl);
+
+      const appId = getSteamAppId(steamUrl);
+
+      if (!appId) {
+        return fallback;
+      }
+
+      const image = document.createElement("img");
+
+      image.className = "game-artwork";
+
+      image.alt = game.title + " Steam artwork";
+
+      image.loading = "lazy";
+
+      image.decoding = "async";
+
+      image.src =
+        "https://shared.fastly.steamstatic.com/" +
+        "store_item_assets/steam/apps/" +
+        appId +
+        "/header.jpg";
+
+      image.onerror = () => {
+        image.replaceWith(fallback);
+      };
+
+      return image;
+    }
+
+    /* ==========================
+       CREATE GAME CARD
+    ========================== */
+
+    function createGameCard(game) {
+      const card =
+        document.createElement("article");
+
+      card.className = "game-card";
+
+      /* OFFICIAL STEAM ARTWORK */
+
+      const artwork = createGameArtwork(game);
+
+      /* GAME TITLE */
+
+      const title =
+        document.createElement("h3");
+
+      title.textContent =
+        game.title || "Unnamed Game";
+
+      /* GAME DESCRIPTION */
 
       const description =
         document.createElement("p");
 
-      description.className = "game-description";
-      description.textContent =
-        game.description || "Community multiplayer game.";
+      description.className =
+        "game-description";
 
-      const tags = document.createElement("div");
+      description.textContent =
+        game.description ||
+        "Community multiplayer game.";
+
+      /* GAME TAGS */
+
+      const tags =
+        document.createElement("div");
+
       tags.className = "game-tags";
 
-      const categoryTag = document.createElement("span");
+      const categoryTag =
+        document.createElement("span");
+
       categoryTag.className = "game-tag";
+
       categoryTag.textContent =
         game.category || "Multiplayer";
 
       tags.appendChild(categoryTag);
 
+      /* PLATFORM */
+
       if (game.platform) {
-        const platformTag = document.createElement("span");
+        const platformTag =
+          document.createElement("span");
+
         platformTag.className = "game-tag";
+
         platformTag.textContent = game.platform;
+
         tags.appendChild(platformTag);
       }
+
+      /* PLAYER COUNT */
 
       if (
         typeof game.players === "number" &&
         Number.isFinite(game.players) &&
         game.players > 0
       ) {
-        const playerTag = document.createElement("span");
+        const playerTag =
+          document.createElement("span");
+
         playerTag.className = "game-tag";
+
         playerTag.textContent =
           "Up to " + game.players + " players";
+
         tags.appendChild(playerTag);
       }
 
+      /* ADD MAIN CARD CONTENT */
+
       card.append(
-        icon,
+        artwork,
         title,
         description,
         tags
       );
 
-      const steamUrl = safeSteamUrl(game.steamUrl);
+      /* STEAM STORE LINK */
+
+      const steamUrl =
+        safeSteamUrl(game.steamUrl);
 
       if (steamUrl) {
-        const link = document.createElement("a");
+        const link =
+          document.createElement("a");
+
         link.className = "game-link";
+
         link.href = steamUrl;
+
         link.target = "_blank";
+
         link.rel = "noopener noreferrer";
+
         link.textContent = "View on Steam ↗";
+
         card.appendChild(link);
+
       } else {
-        const noLink = document.createElement("span");
+        const noLink =
+          document.createElement("span");
+
         noLink.className = "game-no-link";
-        noLink.textContent = "Steam link coming soon";
+
+        noLink.textContent =
+          "Steam link coming soon";
+
         card.appendChild(noLink);
       }
 
       return card;
     }
 
-    /* CATEGORY BUTTONS */
+    /* ==========================
+       CATEGORY FILTER BUTTONS
+    ========================== */
 
     function renderCategoryFilters() {
       const categories = [
         "All Games",
         ...new Set(
-          allGames.map(game => game.category)
+          allGames
+            .map(game => game.category)
             .filter(Boolean)
         )
       ];
@@ -850,19 +1058,33 @@
       categoryFilters.replaceChildren();
 
       categories.forEach(category => {
-        const button = document.createElement("button");
+        const button =
+          document.createElement("button");
 
         button.type = "button";
+
         button.className = "filter-button";
+
         button.textContent = category;
 
-        const active = selectedCategory === category;
-        button.classList.toggle("active", active);
-        button.setAttribute("aria-pressed", String(active));
+        const active =
+          selectedCategory === category;
+
+        button.classList.toggle(
+          "active",
+          active
+        );
+
+        button.setAttribute(
+          "aria-pressed",
+          String(active)
+        );
 
         button.addEventListener("click", () => {
           selectedCategory = category;
+
           renderCategoryFilters();
+
           renderGames();
         });
 
@@ -870,7 +1092,9 @@
       });
     }
 
-    /* SEARCH AND FILTER */
+    /* ==========================
+       SEARCH AND FILTER GAMES
+    ========================== */
 
     function renderGames() {
       const query = gameSearch.value
@@ -899,17 +1123,31 @@
         return matchesSearch && matchesCategory;
       });
 
+      /* CLEAR PREVIOUS CARDS */
+
       gameGrid.replaceChildren();
 
+      /* ADD MATCHING GAMES */
+
       filtered.forEach(game => {
-        gameGrid.appendChild(createGameCard(game));
+        gameGrid.appendChild(
+          createGameCard(game)
+        );
       });
 
-      gameCount.textContent =
-        "Showing " + filtered.length +
-        " of " + allGames.length + " games";
+      /* GAME COUNT */
 
-      libraryMessage.hidden = filtered.length > 0;
+      gameCount.textContent =
+        "Showing " +
+        filtered.length +
+        " of " +
+        allGames.length +
+        " games";
+
+      /* EMPTY STATE */
+
+      libraryMessage.hidden =
+        filtered.length > 0;
 
       if (!filtered.length) {
         libraryMessage.textContent =
@@ -919,7 +1157,9 @@
       }
     }
 
-    /* LOAD DATABASE */
+    /* ==========================
+       LOAD THE GAME DATABASE
+    ========================== */
 
     async function loadGames() {
       try {
@@ -949,11 +1189,16 @@
           game.title.trim() !== ""
         );
 
+        /* SORT GAMES ALPHABETICALLY */
+
         allGames.sort((a, b) =>
           a.title.localeCompare(b.title)
         );
 
+        /* BUILD THE LIBRARY */
+
         renderCategoryFilters();
+
         renderGames();
 
       } catch (error) {
@@ -966,22 +1211,28 @@
           "Game library unavailable";
 
         libraryMessage.hidden = false;
+
         libraryMessage.textContent =
           "Unable to load the game library. " +
           "Please check data/games.json and refresh.";
       }
     }
 
-    /* SEARCH EVENTS */
+    /* ==========================
+       SEARCH INPUT
+    ========================== */
 
     gameSearch.addEventListener(
       "input",
       renderGames
     );
 
-    /* INITIAL LOAD */
+    /* ==========================
+       INITIAL LOAD
+    ========================== */
 
     loadGames();
+
   </script>
 
 </body>
